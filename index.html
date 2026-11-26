@@ -28,46 +28,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>orhan.prints — Snapmaker U1 Stepper Synth</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Display"', '"SF Pro Text"', '"Segoe UI"', 'Roboto', 'Helvetica', 'Arial', 'sans-serif'],
-            mono: ['"SF Mono"', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', '"Liberation Mono"', 'monospace'],
-          },
-          colors: {
-            apple: {
-              bg: '#F5F5F7',
-              card: '#FFFFFF',
-              elevated: '#E8E8ED',
-              border: 'rgba(0, 0, 0, 0.1)',
-              ink: '#1D1D1F',
-              sub: '#86868B',
-              blue: '#0071E3',
-              blueHover: '#0077ED'
-            },
-            darkapple: {
-              bg: '#000000',
-              card: '#1C1C1E',
-              elevated: '#2C2C2E',
-              border: 'rgba(255, 255, 255, 0.12)',
-              ink: '#F5F5F7',
-              sub: '#98989D',
-              blue: '#0A84FF',
-              blueHover: '#409CFF'
-            }
-          },
-          boxShadow: {
-            'apple': '0 4px 20px rgba(0, 0, 0, 0.06), 0 1px 3px rgba(0, 0, 0, 0.04)',
-            'apple-dark': '0 8px 32px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.08)',
-          }
-        }
-      }
-    };
-  </script>
+  <style id="tw-compiled">/* Tailwind 3.4.19, precompiled so the page needs no network. After changing classes, run from this folder: npx tailwindcss@3 -c tailwind.config.js -i tailwind.in.css -o /tmp/out.css --minify — then replace the rules below with /tmp/out.css. */
+*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:-apple-system,BlinkMacSystemFont,SF Pro Display,SF Pro Text,Segoe UI,Roboto,Helvetica,Arial,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:SF Mono,ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width:640px){.container{max-width:640px}}@media (min-width:768px){.container{max-width:768px}}@media (min-width:1024px){.container{max-width:1024px}}@media (min-width:1280px){.container{max-width:1280px}}@media (min-width:1536px){.container{max-width:1536px}}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.\!relative{position:relative!important}.relative{position:relative}.sticky{position:sticky}.top-0{top:0}.z-40{z-index:40}.mx-auto{margin-left:auto;margin-right:auto}.mr-1\.5{margin-right:.375rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.hidden{display:none}.aspect-square{aspect-ratio:1/1}.h-0{height:0}.h-1\.5{height:.375rem}.h-10{height:2.5rem}.h-14{height:3.5rem}.h-2{height:.5rem}.h-2\.5{height:.625rem}.h-24{height:6rem}.h-3\.5{height:.875rem}.h-32{height:8rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-\[150px\]{height:150px}.h-\[320px\]{height:320px}.h-full{height:100%}.max-h-44{max-height:11rem}.w-0{width:0}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-2{width:.5rem}.w-2\.5{width:.625rem}.w-3\.5{width:.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-full{width:100%}.min-w-0{min-width:0}.max-w-5xl{max-width:64rem}.max-w-\[380px\]{max-width:380px}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%}.-translate-x-1\/2,.translate-x-0{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-x-0{--tw-translate-x:0px}.translate-x-5{--tw-translate-x:1.25rem}.transform,.translate-x-5{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-ew-resize{cursor:ew-resize}.cursor-pointer{cursor:pointer}.touch-none{touch-action:none}.select-none{-webkit-user-select:none;-moz-user-select:none;user-select:none}.resize-y{resize:vertical}.resize{resize:both}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-3\.5{gap:.875rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.gap-x-4{-moz-column-gap:1rem;column-gap:1rem}.gap-y-1{row-gap:.25rem}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem*var(--tw-space-y-reverse))}.space-y-6>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem*var(--tw-space-y-reverse))}.overflow-auto{overflow:auto}.overflow-hidden{overflow:hidden}.scroll-smooth{scroll-behavior:smooth}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-sm{border-radius:.125rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-b-\[6px\]{border-bottom-width:6px}.border-l-\[4px\]{border-left-width:4px}.border-r-\[4px\]{border-right-width:4px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-apple-blue{--tw-border-opacity:1;border-color:rgb(0 113 227/var(--tw-border-opacity,1))}.border-apple-border{border-color:rgba(0,0,0,.1)}.border-black\/10{border-color:rgba(0,0,0,.1)}.border-black\/15{border-color:rgba(0,0,0,.15)}.border-black\/20{border-color:rgba(0,0,0,.2)}.border-transparent{border-color:transparent}.border-b-apple-blue{--tw-border-opacity:1;border-bottom-color:rgb(0 113 227/var(--tw-border-opacity,1))}.border-l-transparent{border-left-color:transparent}.border-r-transparent{border-right-color:transparent}.bg-\[\#F8F9FA\]{--tw-bg-opacity:1;background-color:rgb(248 249 250/var(--tw-bg-opacity,1))}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11/var(--tw-bg-opacity,1))}.bg-apple-bg{--tw-bg-opacity:1;background-color:rgb(245 245 247/var(--tw-bg-opacity,1))}.bg-apple-bg\/50{background-color:rgba(245,245,247,.5)}.bg-apple-bg\/60{background-color:rgba(245,245,247,.6)}.bg-apple-bg\/80{background-color:rgba(245,245,247,.8)}.bg-apple-blue{--tw-bg-opacity:1;background-color:rgb(0 113 227/var(--tw-bg-opacity,1))}.bg-apple-blue\/10{background-color:rgba(0,113,227,.1)}.bg-apple-card{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-apple-elevated{--tw-bg-opacity:1;background-color:rgb(232 232 237/var(--tw-bg-opacity,1))}.bg-apple-elevated\/40{background-color:rgba(232,232,237,.4)}.bg-apple-elevated\/70{background-color:rgba(232,232,237,.7)}.bg-apple-elevated\/80{background-color:rgba(232,232,237,.8)}.bg-black\/10{background-color:rgba(0,0,0,.1)}.bg-black\/20{background-color:rgba(0,0,0,.2)}.bg-black\/5{background-color:rgba(0,0,0,.05)}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129/var(--tw-bg-opacity,1))}.bg-red-500{--tw-bg-opacity:1;background-color:rgb(239 68 68/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.p-1{padding:.25rem}.p-3{padding:.75rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.px-0\.5{padding-left:.125rem;padding-right:.125rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-7{padding-top:1.75rem;padding-bottom:1.75rem}.pb-6{padding-bottom:1.5rem}.pb-8{padding-bottom:2rem}.pt-1{padding-top:.25rem}.pt-4{padding-top:1rem}.text-left{text-align:left}.text-right{text-align:right}.font-mono{font-family:SF Mono,ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,monospace}.font-sans{font-family:-apple-system,BlinkMacSystemFont,SF Pro Display,SF Pro Text,Segoe UI,Roboto,Helvetica,Arial,sans-serif}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[17px\]{font-size:17px}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xs{font-size:.75rem;line-height:1rem}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.tabular-nums{--tw-numeric-spacing:tabular-nums;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-.025em}.tracking-wider{letter-spacing:.05em}.text-\[\#1D1D1F\]{--tw-text-opacity:1;color:rgb(29 29 31/var(--tw-text-opacity,1))}.text-amber-500{--tw-text-opacity:1;color:rgb(245 158 11/var(--tw-text-opacity,1))}.text-apple-blue{--tw-text-opacity:1;color:rgb(0 113 227/var(--tw-text-opacity,1))}.text-apple-ink{--tw-text-opacity:1;color:rgb(29 29 31/var(--tw-text-opacity,1))}.text-apple-sub{--tw-text-opacity:1;color:rgb(134 134 139/var(--tw-text-opacity,1))}.text-emerald-500{--tw-text-opacity:1;color:rgb(16 185 129/var(--tw-text-opacity,1))}.text-red-500{--tw-text-opacity:1;color:rgb(239 68 68/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-50{opacity:.5}.opacity-75{opacity:.75}.shadow{--tw-shadow:0 1px 3px 0 rgba(0,0,0,.1),0 1px 2px -1px rgba(0,0,0,.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color),0 1px 2px -1px var(--tw-shadow-color)}.shadow,.shadow-apple{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-apple{--tw-shadow:0 4px 20px rgba(0,0,0,.06),0 1px 3px rgba(0,0,0,.04);--tw-shadow-colored:0 4px 20px var(--tw-shadow-color),0 1px 3px var(--tw-shadow-color)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgba(0,0,0,.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color)}.shadow-inner,.shadow-sm{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color)}.outline{outline-style:solid}.ring-0{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-xl{--tw-backdrop-blur:blur(24px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-\[width\]{transition-property:width;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-200{transition-duration:.2s}.duration-75{transition-duration:75ms}.ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}.selection\:bg-apple-blue ::-moz-selection{--tw-bg-opacity:1;background-color:rgb(0 113 227/var(--tw-bg-opacity,1))}.selection\:bg-apple-blue ::selection{--tw-bg-opacity:1;background-color:rgb(0 113 227/var(--tw-bg-opacity,1))}.selection\:text-white ::-moz-selection{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.selection\:text-white ::selection{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.selection\:bg-apple-blue::-moz-selection{--tw-bg-opacity:1;background-color:rgb(0 113 227/var(--tw-bg-opacity,1))}.selection\:bg-apple-blue::selection{--tw-bg-opacity:1;background-color:rgb(0 113 227/var(--tw-bg-opacity,1))}.selection\:text-white::-moz-selection{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.selection\:text-white::selection{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.hover\:border-apple-blue:hover{--tw-border-opacity:1;border-color:rgb(0 113 227/var(--tw-border-opacity,1))}.hover\:border-red-500:hover{--tw-border-opacity:1;border-color:rgb(239 68 68/var(--tw-border-opacity,1))}.hover\:bg-apple-blueHover:hover{--tw-bg-opacity:1;background-color:rgb(0 119 237/var(--tw-bg-opacity,1))}.hover\:bg-red-600:hover{--tw-bg-opacity:1;background-color:rgb(220 38 38/var(--tw-bg-opacity,1))}.hover\:text-red-500:hover{--tw-text-opacity:1;color:rgb(239 68 68/var(--tw-text-opacity,1))}.hover\:opacity-100:hover{opacity:1}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus\:ring-apple-blue:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(0 113 227/var(--tw-ring-opacity,1))}.disabled\:cursor-not-allowed:disabled{cursor:not-allowed}.disabled\:opacity-40:disabled{opacity:.4}.group:hover .group-hover\:border-apple-blue{--tw-border-opacity:1;border-color:rgb(0 113 227/var(--tw-border-opacity,1))}.group:hover .group-hover\:bg-apple-blue{--tw-bg-opacity:1;background-color:rgb(0 113 227/var(--tw-bg-opacity,1))}.group:hover .group-hover\:text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.dark\:inline-flex:is(.dark *){display:inline-flex}.dark\:hidden:is(.dark *){display:none}.dark\:border-darkapple-blue:is(.dark *){--tw-border-opacity:1;border-color:rgb(10 132 255/var(--tw-border-opacity,1))}.dark\:border-darkapple-border:is(.dark *){border-color:hsla(0,0%,100%,.12)}.dark\:border-white\/10:is(.dark *){border-color:hsla(0,0%,100%,.1)}.dark\:border-white\/15:is(.dark *){border-color:hsla(0,0%,100%,.15)}.dark\:border-white\/20:is(.dark *){border-color:hsla(0,0%,100%,.2)}.dark\:border-b-darkapple-blue:is(.dark *){--tw-border-opacity:1;border-bottom-color:rgb(10 132 255/var(--tw-border-opacity,1))}.dark\:bg-\[\#141518\]:is(.dark *){--tw-bg-opacity:1;background-color:rgb(20 21 24/var(--tw-bg-opacity,1))}.dark\:bg-darkapple-bg:is(.dark *){--tw-bg-opacity:1;background-color:rgb(0 0 0/var(--tw-bg-opacity,1))}.dark\:bg-darkapple-bg\/80:is(.dark *){background-color:rgba(0,0,0,.8)}.dark\:bg-darkapple-blue:is(.dark *){--tw-bg-opacity:1;background-color:rgb(10 132 255/var(--tw-bg-opacity,1))}.dark\:bg-darkapple-blue\/15:is(.dark *){background-color:rgba(10,132,255,.15)}.dark\:bg-darkapple-card:is(.dark *){--tw-bg-opacity:1;background-color:rgb(28 28 30/var(--tw-bg-opacity,1))}.dark\:bg-darkapple-elevated:is(.dark *){--tw-bg-opacity:1;background-color:rgb(44 44 46/var(--tw-bg-opacity,1))}.dark\:bg-darkapple-elevated\/30:is(.dark *){background-color:rgba(44,44,46,.3)}.dark\:bg-darkapple-elevated\/40:is(.dark *){background-color:rgba(44,44,46,.4)}.dark\:bg-darkapple-elevated\/60:is(.dark *){background-color:rgba(44,44,46,.6)}.dark\:bg-darkapple-elevated\/80:is(.dark *){background-color:rgba(44,44,46,.8)}.dark\:bg-white\/10:is(.dark *){background-color:hsla(0,0%,100%,.1)}.dark\:bg-white\/20:is(.dark *){background-color:hsla(0,0%,100%,.2)}.dark\:bg-white\/25:is(.dark *){background-color:hsla(0,0%,100%,.25)}.dark\:bg-white\/5:is(.dark *){background-color:hsla(0,0%,100%,.05)}.dark\:text-\[\#34D399\]:is(.dark *){--tw-text-opacity:1;color:rgb(52 211 153/var(--tw-text-opacity,1))}.dark\:text-darkapple-blue:is(.dark *){--tw-text-opacity:1;color:rgb(10 132 255/var(--tw-text-opacity,1))}.dark\:text-darkapple-ink:is(.dark *){--tw-text-opacity:1;color:rgb(245 245 247/var(--tw-text-opacity,1))}.dark\:text-darkapple-sub:is(.dark *){--tw-text-opacity:1;color:rgb(152 152 157/var(--tw-text-opacity,1))}.dark\:shadow-apple-dark:is(.dark *){--tw-shadow:0 8px 32px rgba(0,0,0,.5),inset 0 1px 0 hsla(0,0%,100%,.08);--tw-shadow-colored:0 8px 32px var(--tw-shadow-color),inset 0 1px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.dark\:selection\:bg-darkapple-blue :is(.dark *)::-moz-selection{--tw-bg-opacity:1;background-color:rgb(10 132 255/var(--tw-bg-opacity,1))}.dark\:selection\:bg-darkapple-blue :is(.dark *)::selection{--tw-bg-opacity:1;background-color:rgb(10 132 255/var(--tw-bg-opacity,1))}.dark\:selection\:bg-darkapple-blue:is(.dark *)::-moz-selection{--tw-bg-opacity:1;background-color:rgb(10 132 255/var(--tw-bg-opacity,1))}.dark\:selection\:bg-darkapple-blue:is(.dark *)::selection{--tw-bg-opacity:1;background-color:rgb(10 132 255/var(--tw-bg-opacity,1))}.dark\:hover\:border-darkapple-blue:hover:is(.dark *){--tw-border-opacity:1;border-color:rgb(10 132 255/var(--tw-border-opacity,1))}.group:hover .dark\:group-hover\:border-darkapple-blue:is(.dark *){--tw-border-opacity:1;border-color:rgb(10 132 255/var(--tw-border-opacity,1))}@media (min-width:640px){.sm\:inline-flex{display:inline-flex}.sm\:w-auto{width:auto}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.sm\:grid-cols-5{grid-template-columns:repeat(5,minmax(0,1fr))}.sm\:flex-row{flex-direction:row}.sm\:p-7{padding:1.75rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:px-7{padding-left:1.75rem;padding-right:1.75rem}.sm\:py-9{padding-top:2.25rem;padding-bottom:2.25rem}.sm\:text-\[19px\]{font-size:19px}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}}@media (min-width:768px){.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (min-width:1024px){.lg\:col-span-5{grid-column:span 5/span 5}.lg\:col-span-7{grid-column:span 7/span 7}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.lg\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}}</style>
   <script>
     (function () {
       const saved = localStorage.getItem('orhan_prints_theme');
@@ -131,6 +93,10 @@
       pointer-events: auto; position: relative; z-index: 10;
     }
 
+    .is-off { opacity: 0.45; }
+    .is-off :where(button, input, select) { cursor: not-allowed; }
+    button:disabled, input:disabled, select:disabled { cursor: not-allowed; }
+
     select.custom-select {
       -webkit-appearance: none;
       appearance: none;
@@ -161,6 +127,10 @@
 
   <main class="max-w-5xl mx-auto px-4 sm:px-6 py-7 sm:py-9 space-y-6">
 
+    <p class="text-sm text-apple-sub dark:text-darkapple-sub leading-relaxed max-w-2xl">
+      Turn a melody into motor G-code for the Snapmaker U1 — preview it, trim it, export it.
+    </p>
+
     <!-- MODULE 01: SOURCE SELECTION -->
     <section class="rounded-2xl bg-apple-card dark:bg-darkapple-card border border-apple-border dark:border-darkapple-border shadow-apple dark:shadow-apple-dark p-5 sm:p-7 space-y-5">
       <div class="flex items-center gap-2.5">
@@ -181,7 +151,7 @@
               Upload <span class="font-mono text-apple-blue dark:text-darkapple-blue">.MID</span>, <span class="font-mono text-apple-blue dark:text-darkapple-blue">.MIDI</span>, <span class="font-mono text-apple-blue dark:text-darkapple-blue">.MP3</span>, or <span class="font-mono text-apple-blue dark:text-darkapple-blue">.WAV</span>
             </div>
             <div id="fileStatusText" class="text-xs text-apple-sub dark:text-darkapple-sub truncate mt-0.5">
-              Drop file here or choose a preset below
+              Drop a file or pick a preset
             </div>
           </div>
         </div>
@@ -191,14 +161,14 @@
       </label>
 
       <!-- Optional Low-Volume Audio Sensitivity Toggle (L+R Stereo Mix) -->
-      <div class="flex items-center justify-between gap-4 px-4 py-3 rounded-xl bg-apple-bg/60 dark:bg-darkapple-elevated/40 border border-apple-border dark:border-darkapple-border">
+      <div id="lowVolumeBlock" class="flex items-center justify-between gap-4 px-4 py-3 rounded-xl bg-apple-bg/60 dark:bg-darkapple-elevated/40 border border-apple-border dark:border-darkapple-border">
         <div class="min-w-0">
           <div class="text-xs sm:text-sm font-semibold">
             Low-Volume Audio Sensitivity
             <span class="font-mono text-[11px] font-normal text-apple-sub dark:text-darkapple-sub">(MP3 / WAV)</span>
           </div>
           <div class="text-[11px] text-apple-sub dark:text-darkapple-sub mt-0.5">
-            Stereo L+R summed · Captures quiet intros, soft fades, and faster staccato notes
+            Catches quiet intros and soft passages
           </div>
         </div>
         <button id="lowVolToggle" type="button" role="switch" aria-checked="false" aria-label="Toggle Low-Volume Audio Sensitivity" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent bg-black/20 dark:bg-white/20 transition-colors duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-apple-blue">
@@ -224,29 +194,53 @@
           <div id="customPresetLabel" class="font-semibold text-sm truncate">Custom</div>
         </button>
       </div>
+
+      <!-- MIDI track picker, shown only when an uploaded MIDI has more than one instrument -->
+      <div id="midiTrackRow" style="display:none" class="flex-wrap items-center justify-between gap-3 px-4 py-3 rounded-xl bg-apple-bg/60 dark:bg-darkapple-elevated/40 border border-apple-border dark:border-darkapple-border">
+        <div class="min-w-0">
+          <div class="text-xs sm:text-sm font-semibold">MIDI Track</div>
+          <div class="text-[11px] text-apple-sub dark:text-darkapple-sub mt-0.5">Play one instrument instead of the whole file.</div>
+        </div>
+        <select id="midiTrackSelect" aria-label="MIDI track" class="custom-select w-full sm:w-auto rounded-xl bg-apple-elevated/80 dark:bg-darkapple-elevated/80 border border-apple-border dark:border-darkapple-border px-3 py-2 font-mono text-xs focus:outline-none focus:ring-2 focus:ring-apple-blue transition"></select>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-2.5">
+        <div id="importStatus" class="text-[11px] font-mono text-apple-sub dark:text-darkapple-sub leading-relaxed">Play any .gcode file exactly as written.</div>
+        <input id="gcodeFileInput" type="file" accept=".gcode,.nc,.txt" class="sr-only" />
+        <button id="importGcodeBtn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-apple-elevated dark:bg-darkapple-elevated border border-apple-border dark:border-darkapple-border hover:border-apple-blue text-xs font-semibold transition shrink-0">
+          Import .gcode
+        </button>
+      </div>
     </section>
 
     <!-- MODULE 02: ACOUSTIC & KINEMATIC TUNING -->
     <section class="rounded-2xl bg-apple-card dark:bg-darkapple-card border border-apple-border dark:border-darkapple-border shadow-apple dark:shadow-apple-dark p-5 sm:p-7 space-y-6">
-      <div class="flex items-center gap-2.5">
-        <span class="font-mono text-[11px] font-semibold text-apple-blue dark:text-darkapple-blue">02</span>
-        <h2 class="font-semibold text-lg sm:text-[19px]">Acoustic &amp; Kinematic Tuning</h2>
+      <div class="flex flex-wrap items-center justify-between gap-2.5">
+        <div class="flex items-center gap-2.5">
+          <span class="font-mono text-[11px] font-semibold text-apple-blue dark:text-darkapple-blue">02</span>
+          <h2 class="font-semibold text-lg sm:text-[19px]">Sound &amp; Motion</h2>
+        </div>
+        <button id="resetSoundBtn" type="button" title="Restore voice, staccato, acceleration, octave, glide and auto-fit" class="px-3 py-1.5 rounded-full border border-apple-border dark:border-darkapple-border text-[11px] font-semibold hover:border-apple-blue transition">Reset sound</button>
       </div>
 
+      <p id="soundImportNote" style="display:none" class="text-xs text-apple-sub dark:text-darkapple-sub leading-relaxed -mt-2">
+        Imported G-code plays as written — these sound settings don't change it.
+      </p>
+
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="space-y-2.5">
+        <div id="voiceModeBlock" class="space-y-2.5">
           <label class="text-sm font-semibold block">Voice Mode</label>
           <div class="grid grid-cols-3 gap-1 p-1 rounded-xl bg-apple-elevated dark:bg-darkapple-bg border border-apple-border dark:border-darkapple-border">
             <button type="button" data-voicemode="3track" class="voice-mode-btn py-1.5 px-2 rounded-lg bg-apple-card dark:bg-darkapple-elevated shadow-sm text-xs font-semibold transition-all">3-Axis</button>
             <button type="button" data-voicemode="2track" class="voice-mode-btn py-1.5 px-2 rounded-lg text-apple-sub dark:text-darkapple-sub text-xs font-medium transition-all">2-Axis</button>
             <button type="button" data-voicemode="loudY" class="voice-mode-btn py-1.5 px-2 rounded-lg text-apple-sub dark:text-darkapple-sub text-xs font-medium transition-all">1-Axis</button>
           </div>
-          <p class="text-xs text-apple-sub dark:text-darkapple-sub leading-relaxed">Splits lead and harmony diagonally across CoreXY Motors A &amp; B while vibrating the Z steel bed for bass resonance.</p>
+          <p class="text-xs text-apple-sub dark:text-darkapple-sub leading-relaxed">3-Axis: lead and harmony on X/Y, bass on the Z bed.</p>
         </div>
 
-        <div class="space-y-2.5">
+        <div id="staccatoBlock" class="space-y-2.5">
           <div class="flex items-center justify-between">
-            <label for="staccatoRange" class="text-sm font-semibold">Staccato Articulation</label>
+            <label for="staccatoRange" class="text-sm font-semibold">Staccato</label>
             <span id="staccatoValue" class="font-mono text-xs font-semibold text-apple-blue dark:text-darkapple-blue tabular-nums">15 ms</span>
           </div>
           <div class="pt-1">
@@ -259,43 +253,54 @@
             <span style="left: calc(10px + (100% - 20px) * 0.75);" class="absolute top-0 -translate-x-1/2">45ms</span>
             <span style="left: calc(10px + (100% - 20px) * 1.00);" class="absolute top-0 -translate-x-1/2">60ms</span>
           </div>
-          <p class="text-xs text-apple-sub dark:text-darkapple-sub leading-relaxed">Controls <code class="font-mono">G4</code> dwell pauses between notes to brake stepper rotor inertia for crisp plucked separation.</p>
+          <p class="text-xs text-apple-sub dark:text-darkapple-sub leading-relaxed">Pause between notes. More = crisper, shorter notes.</p>
         </div>
 
-        <div class="space-y-2.5">
-          <label for="accelSelect" class="text-sm font-semibold block">Transient Acceleration</label>
+        <div id="accelBlock" class="space-y-2.5">
+          <label for="accelSelect" class="text-sm font-semibold block">Acceleration</label>
           <select id="accelSelect" class="custom-select w-full rounded-xl bg-apple-elevated/80 dark:bg-darkapple-elevated/80 border border-apple-border dark:border-darkapple-border px-3.5 py-2.5 font-mono text-xs font-medium focus:outline-none focus:ring-2 focus:ring-apple-blue transition">
             <option value="10000">M204 S10000 — Smooth</option>
             <option value="15000" selected>M204 S15000 — Standard</option>
             <option value="20000">M204 S20000 — Percussive</option>
           </select>
-          <p class="text-xs text-apple-sub dark:text-darkapple-sub leading-relaxed">Sets temporary stepper cornering punch so motors lock instantaneously onto target pitches before restoring <code class="font-mono">M204 S6000</code>.</p>
+          <p class="text-xs text-apple-sub dark:text-darkapple-sub leading-relaxed">How sharply the motors snap onto each note.</p>
         </div>
 
-        <div class="space-y-2.5">
-          <label for="octaveSelect" class="text-sm font-semibold block">Octave Shift</label>
+        <div id="octaveBlock" class="space-y-2.5">
+          <label for="octaveSelect" class="text-sm font-semibold block">Octave</label>
           <select id="octaveSelect" class="custom-select w-full rounded-xl bg-apple-elevated/80 dark:bg-darkapple-elevated/80 border border-apple-border dark:border-darkapple-border px-3.5 py-2.5 font-mono text-xs font-medium focus:outline-none focus:ring-2 focus:ring-apple-blue transition">
             <option value="-1">-1 Oct (Warm Low)</option>
             <option value="0" selected>0 Oct (Native)</option>
             <option value="+1">+1 Oct (Bright High)</option>
           </select>
-          <p class="text-xs text-apple-sub dark:text-darkapple-sub leading-relaxed">Transposes pitches to keep motor frequencies inside the loudest acoustic resonance band of the U1 frame.</p>
+          <p class="text-xs text-apple-sub dark:text-darkapple-sub leading-relaxed">Shifts everything one octave up or down.</p>
         </div>
       </div>
 
       <!-- Continuous Frequency Glide (Boundary-Bounce) Toggle -->
-      <div class="flex items-center justify-between gap-4 px-4 py-3 rounded-xl bg-apple-bg/60 dark:bg-darkapple-elevated/40 border border-apple-border dark:border-darkapple-border">
+      <div id="glideBlock" class="flex items-center justify-between gap-4 px-4 py-3 rounded-xl bg-apple-bg/60 dark:bg-darkapple-elevated/40 border border-apple-border dark:border-darkapple-border">
         <div class="min-w-0">
-          <div class="text-xs sm:text-sm font-semibold">
-            Continuous Frequency Glide
-            <span class="font-mono text-[11px] font-normal text-apple-sub dark:text-darkapple-sub">(Boundary-Bounce)</span>
-          </div>
+          <div class="text-xs sm:text-sm font-semibold">Continuous Glide</div>
           <div class="text-[11px] text-apple-sub dark:text-darkapple-sub mt-0.5">
-            Chains rising &amp; falling pitches in one smooth direction without reversing clicks, bouncing only at safe box walls
+            Smoother sound, fewer direction-change clicks
           </div>
         </div>
         <button id="continuousGlideToggle" type="button" role="switch" aria-checked="false" aria-label="Toggle Continuous Frequency Glide" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent bg-black/20 dark:bg-white/20 transition-colors duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-apple-blue">
           <span id="continuousGlideThumb" class="pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out translate-x-0"></span>
+        </button>
+      </div>
+
+      <!-- Auto-fit register: keeps the melody where the motors are loudest -->
+      <div id="autoFitBlock" class="flex items-center justify-between gap-4 px-4 py-3 rounded-xl bg-apple-bg/60 dark:bg-darkapple-elevated/40 border border-apple-border dark:border-darkapple-border">
+        <div class="min-w-0">
+          <div class="text-xs sm:text-sm font-semibold">
+            Auto-fit register
+            <span id="autoFitBadge" class="font-mono text-[11px] font-normal text-apple-sub dark:text-darkapple-sub">off</span>
+          </div>
+          <div class="text-[11px] text-apple-sub dark:text-darkapple-sub mt-0.5">Moves the song into the octaves the motors play loudest.</div>
+        </div>
+        <button id="autoFitToggle" type="button" role="switch" aria-checked="false" aria-label="Toggle auto-fit register" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent bg-black/20 dark:bg-white/20 transition-colors duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-apple-blue">
+          <span id="autoFitThumb" class="pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out translate-x-0"></span>
         </button>
       </div>
     </section>
@@ -304,12 +309,12 @@
     <section class="rounded-2xl bg-apple-card dark:bg-darkapple-card border border-apple-border dark:border-darkapple-border shadow-apple dark:shadow-apple-dark p-5 sm:p-7 space-y-5">
       <div class="flex items-center gap-2.5">
         <span class="font-mono text-[11px] font-semibold text-apple-blue dark:text-darkapple-blue">03</span>
-        <h2 class="font-semibold text-lg sm:text-[19px]">Playback Range &amp; Trim</h2>
+        <h2 class="font-semibold text-lg sm:text-[19px]">Trim</h2>
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
         <div class="lg:col-span-5 space-y-4">
-          <div class="grid grid-cols-2 gap-3">
+          <div class="grid grid-cols-3 gap-3">
             <div class="space-y-1.5">
               <label for="startSecInput" class="block font-mono text-[11px] font-semibold text-apple-sub dark:text-darkapple-sub uppercase tracking-wider">Start (s)</label>
               <input id="startSecInput" type="number" step="0.1" min="0" class="w-full rounded-xl bg-apple-elevated/70 dark:bg-darkapple-elevated border border-apple-border dark:border-darkapple-border px-3 py-2 font-mono text-xs tabular-nums focus:outline-none focus:ring-2 focus:ring-apple-blue" value="0.0" />
@@ -318,6 +323,10 @@
               <label for="endSecInput" class="block font-mono text-[11px] font-semibold text-apple-sub dark:text-darkapple-sub uppercase tracking-wider">End (s)</label>
               <input id="endSecInput" type="number" step="0.1" min="0.1" class="w-full rounded-xl bg-apple-elevated/70 dark:bg-darkapple-elevated border border-apple-border dark:border-darkapple-border px-3 py-2 font-mono text-xs tabular-nums focus:outline-none focus:ring-2 focus:ring-apple-blue" value="0.0" />
             </div>
+            <div class="space-y-1.5">
+              <span class="block font-mono text-[11px] font-semibold text-apple-sub dark:text-darkapple-sub uppercase tracking-wider">Total (s)</span>
+              <div id="trimTotalValue" class="w-full rounded-xl bg-apple-bg dark:bg-darkapple-bg border border-apple-border dark:border-darkapple-border px-3 py-2 font-mono text-xs font-semibold tabular-nums text-apple-blue dark:text-darkapple-blue">0.0</div>
+            </div>
           </div>
 
           <button id="fullTrackBtn" type="button" class="w-full py-2.5 rounded-xl bg-apple-elevated dark:bg-darkapple-elevated border border-apple-border dark:border-darkapple-border font-mono text-xs font-semibold hover:border-apple-blue transition flex items-center justify-center gap-2">
@@ -325,9 +334,7 @@
             <span id="fullTrackBadge" class="text-apple-blue dark:text-darkapple-blue tabular-nums">(0.0s)</span>
           </button>
 
-          <p class="text-xs text-apple-sub dark:text-darkapple-sub leading-relaxed">
-            Drag the left or right trim brackets directly on the audio waveform (or use the sliders below) to isolate a chorus or hook.
-          </p>
+          <p class="text-xs text-apple-sub dark:text-darkapple-sub leading-relaxed">Drag the brackets to pick the part you want.</p>
         </div>
 
         <!-- Visual audio waveform container with interactive bracket handles + dual sliders -->
@@ -335,7 +342,7 @@
           <div class="p-4 rounded-2xl bg-apple-bg dark:bg-darkapple-bg border border-apple-border dark:border-darkapple-border space-y-2.5">
             <div class="flex items-center justify-between font-mono text-xs text-apple-sub dark:text-darkapple-sub tabular-nums">
               <span id="trimRangeDisplay">0.0s — 0.0s</span>
-              <span class="text-apple-blue dark:text-darkapple-blue font-semibold">Active Clip Window</span>
+              <span class="text-apple-blue dark:text-darkapple-blue font-semibold">Selected</span>
             </div>
 
             <div class="relative w-full h-24 rounded-xl overflow-hidden bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 select-none">
@@ -349,6 +356,27 @@
           </div>
         </div>
       </div>
+
+      <!-- Note map: every note in the track, including what the trim and the compiler discard -->
+      <div class="p-4 rounded-2xl bg-apple-bg dark:bg-darkapple-bg border border-apple-border dark:border-darkapple-border space-y-2.5">
+        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs text-apple-sub dark:text-darkapple-sub tabular-nums">
+          <span class="text-apple-blue dark:text-darkapple-blue font-semibold">Note Map</span>
+          <span id="noteRollStats">—</span>
+        </div>
+
+        <div class="relative w-full h-[150px] rounded-xl overflow-hidden bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10">
+          <canvas id="noteRollCanvas" class="w-full h-full block"></canvas>
+        </div>
+
+        <div class="text-[11px] font-mono text-apple-sub dark:text-darkapple-sub flex flex-wrap gap-x-4 gap-y-1">
+          <span><span class="inline-block w-2 h-2 rounded-sm bg-apple-blue dark:bg-darkapple-blue mr-1.5"></span>Lead</span>
+          <span><span class="inline-block w-2 h-2 rounded-sm bg-amber-500 mr-1.5"></span>Harmony</span>
+          <span><span class="inline-block w-2 h-2 rounded-sm bg-emerald-500 mr-1.5"></span>Bass (Z bed)</span>
+          <span><span class="inline-block w-2 h-2 rounded-sm bg-red-500 mr-1.5"></span>Dropped</span>
+          <span><span class="inline-block w-2 h-2 rounded-sm bg-black/20 dark:bg-white/25 mr-1.5"></span>Cut by trim</span>
+          <span><span class="inline-block w-0 h-0 border-l-[4px] border-r-[4px] border-b-[6px] border-l-transparent border-r-transparent border-b-apple-blue dark:border-b-darkapple-blue mr-1.5"></span>Octave-folded</span>
+        </div>
+      </div>
     </section>
 
     <!-- MODULE 04: REALISTIC 2D BED SIMULATOR (LIGHT/DARK ADAPTIVE) -->
@@ -356,10 +384,10 @@
       <div class="flex flex-wrap items-center justify-between gap-3">
         <div class="flex items-center gap-2.5">
           <span class="font-mono text-[11px] font-semibold text-apple-blue dark:text-darkapple-blue">04</span>
-          <h2 class="font-semibold text-lg sm:text-[19px]">2D Snapmaker U1 Kinematic Preview</h2>
+          <h2 class="font-semibold text-lg sm:text-[19px]">Printer Preview</h2>
         </div>
 
-        <button id="previewBtn" type="button" class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-apple-blue dark:bg-darkapple-blue hover:bg-apple-blueHover text-white text-xs font-semibold shadow-sm transition">
+        <button id="previewBtn" type="button" title="Play / stop (Space)" aria-keyshortcuts="Space" class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-apple-blue dark:bg-darkapple-blue hover:bg-apple-blueHover text-white text-xs font-semibold shadow-sm transition">
           <svg id="playIcon" class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg>
           <svg id="stopIcon" class="w-3.5 h-3.5 hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M6 6h12v12H6z" /></svg>
           <span id="previewBtnText">Play</span>
@@ -421,7 +449,7 @@
         <div class="flex items-center gap-2">
           <button id="downloadGcodeBtn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-apple-elevated dark:bg-darkapple-elevated border border-apple-border dark:border-darkapple-border hover:border-apple-blue text-xs font-semibold transition">
             <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" /></svg>
-            Download .gcode
+            Export .gcode
           </button>
           <button id="copyGcodeBtn" type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-apple-blue dark:bg-darkapple-blue hover:bg-apple-blueHover text-white text-xs font-semibold shadow-sm transition">
             <svg id="copyIcon" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" /></svg>
@@ -437,37 +465,69 @@
       </div>
     </section>
 
-    <!-- SETUP GUIDE -->
+
+    <!-- MODULE 06: SETUP -->
     <section class="rounded-2xl bg-apple-card dark:bg-darkapple-card border border-apple-border dark:border-darkapple-border shadow-apple dark:shadow-apple-dark p-5 sm:p-7 space-y-5">
       <div class="flex items-center gap-2.5">
-        <span class="font-mono text-[11px] font-semibold text-apple-blue dark:text-darkapple-blue">05</span>
-        <h2 class="font-semibold text-lg sm:text-[19px]">Klipper &amp; OrcaSlicer Setup</h2>
+        <span class="font-mono text-[11px] font-semibold text-apple-blue dark:text-darkapple-blue">06</span>
+        <h2 class="font-semibold text-lg sm:text-[19px]">Setup</h2>
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
         <div class="p-4 rounded-xl bg-apple-bg dark:bg-darkapple-bg border border-apple-border dark:border-darkapple-border space-y-1.5">
           <div class="font-mono text-xs font-semibold text-apple-blue dark:text-darkapple-blue">01. Home All Axes</div>
-          <p class="text-xs text-apple-sub dark:text-darkapple-sub leading-relaxed">Click <strong class="text-apple-ink dark:text-darkapple-ink">Home All (G28)</strong> in Fluidd first so Klipper establishes <code class="font-mono">X0 Y0 Z0</code> before centering at <code class="font-mono">X135 Y135 Z15</code>.</p>
+          <p class="text-xs text-apple-sub dark:text-darkapple-sub leading-relaxed">Home all axes first.</p>
         </div>
         <div class="p-4 rounded-xl bg-apple-bg dark:bg-darkapple-bg border border-apple-border dark:border-darkapple-border space-y-1.5">
           <div class="font-mono text-xs font-semibold text-apple-blue dark:text-darkapple-blue">02. Test in Fluidd Console</div>
-          <p class="text-xs text-apple-sub dark:text-darkapple-sub leading-relaxed">Select <strong class="text-apple-ink dark:text-darkapple-ink">Fluidd Console</strong>, click <strong class="text-apple-ink dark:text-darkapple-ink">Copy G-Code</strong>, paste into the Fluidd Console input box, and press Enter.</p>
+          <p class="text-xs text-apple-sub dark:text-darkapple-sub leading-relaxed">Paste the console code into Fluidd and run it.</p>
         </div>
         <div class="p-4 rounded-xl bg-apple-bg dark:bg-darkapple-bg border border-apple-border dark:border-darkapple-border space-y-1.5">
-          <div class="font-mono text-xs font-semibold text-apple-blue dark:text-darkapple-blue">03. Save to printer.cfg</div>
-          <p class="text-xs text-apple-sub dark:text-darkapple-sub leading-relaxed">Switch to <strong class="text-apple-ink dark:text-darkapple-ink">printer.cfg</strong>, paste <code class="font-mono">[gcode_macro START_CHIME]</code> at the bottom of your config, and hit <strong class="text-apple-ink dark:text-darkapple-ink">Save &amp; Restart</strong>.</p>
+          <div class="font-mono text-xs font-semibold text-apple-blue dark:text-darkapple-blue">03. Save as a macro</div>
+          <p class="text-xs text-apple-sub dark:text-darkapple-sub leading-relaxed">Paste the printer.cfg version at the bottom and restart.</p>
         </div>
         <div class="p-4 rounded-xl bg-apple-bg dark:bg-darkapple-bg border border-apple-border dark:border-darkapple-border space-y-1.5">
           <div class="font-mono text-xs font-semibold text-apple-blue dark:text-darkapple-blue">04. Trigger in OrcaSlicer</div>
-          <p class="text-xs text-apple-sub dark:text-darkapple-sub leading-relaxed">Add <code class="font-mono">START_CHIME</code> inside <strong class="text-apple-ink dark:text-darkapple-ink">Machine Start G-code</strong> right after <code class="font-mono">G28</code> to play on every print start.</p>
+          <p class="text-xs text-apple-sub dark:text-darkapple-sub leading-relaxed">Add <code class="font-mono">START_CHIME</code> after <code class="font-mono">G28</code> to play on every print.</p>
         </div>
       </div>
+    </section>
+
+    <!-- MODULE 07: PRINTER PROFILE (collapsed by default) -->
+    <section class="rounded-2xl bg-apple-card dark:bg-darkapple-card border border-apple-border dark:border-darkapple-border shadow-apple dark:shadow-apple-dark overflow-hidden">
+      <details>
+        <summary class="px-5 sm:px-7 py-4 cursor-pointer select-none flex items-center justify-between gap-3">
+          <div class="flex items-center gap-2.5">
+            <span class="font-mono text-[11px] font-semibold text-apple-blue dark:text-darkapple-blue">07</span>
+            <h2 class="font-semibold text-lg sm:text-[19px]">Printer Profile</h2>
+          </div>
+          <span class="font-mono text-[11px] text-apple-sub dark:text-darkapple-sub">bed &amp; safe box</span>
+        </summary>
+        <div class="px-5 sm:px-7 pb-6 space-y-4">
+          <p class="text-xs text-apple-sub dark:text-darkapple-sub leading-relaxed">Every song is compiled inside this box, and each leg is capped at half a box span — so a smaller box can only make the motion safer.</p>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <label class="block space-y-1.5"><span class="block font-mono text-[10px] uppercase tracking-wider text-apple-sub dark:text-darkapple-sub">Bed X (mm)</span><input id="prof_bedX" type="number" step="0.1" class="w-full rounded-lg bg-apple-elevated/70 dark:bg-darkapple-elevated border border-apple-border dark:border-darkapple-border px-2.5 py-1.5 font-mono text-xs tabular-nums focus:outline-none focus:ring-2 focus:ring-apple-blue" /></label>
+            <label class="block space-y-1.5"><span class="block font-mono text-[10px] uppercase tracking-wider text-apple-sub dark:text-darkapple-sub">Bed Y (mm)</span><input id="prof_bedY" type="number" step="0.1" class="w-full rounded-lg bg-apple-elevated/70 dark:bg-darkapple-elevated border border-apple-border dark:border-darkapple-border px-2.5 py-1.5 font-mono text-xs tabular-nums focus:outline-none focus:ring-2 focus:ring-apple-blue" /></label>
+            <label class="block space-y-1.5"><span class="block font-mono text-[10px] uppercase tracking-wider text-apple-sub dark:text-darkapple-sub">X min</span><input id="prof_minX" type="number" step="0.1" class="w-full rounded-lg bg-apple-elevated/70 dark:bg-darkapple-elevated border border-apple-border dark:border-darkapple-border px-2.5 py-1.5 font-mono text-xs tabular-nums focus:outline-none focus:ring-2 focus:ring-apple-blue" /></label>
+            <label class="block space-y-1.5"><span class="block font-mono text-[10px] uppercase tracking-wider text-apple-sub dark:text-darkapple-sub">X max</span><input id="prof_maxX" type="number" step="0.1" class="w-full rounded-lg bg-apple-elevated/70 dark:bg-darkapple-elevated border border-apple-border dark:border-darkapple-border px-2.5 py-1.5 font-mono text-xs tabular-nums focus:outline-none focus:ring-2 focus:ring-apple-blue" /></label>
+            <label class="block space-y-1.5"><span class="block font-mono text-[10px] uppercase tracking-wider text-apple-sub dark:text-darkapple-sub">Y min</span><input id="prof_minY" type="number" step="0.1" class="w-full rounded-lg bg-apple-elevated/70 dark:bg-darkapple-elevated border border-apple-border dark:border-darkapple-border px-2.5 py-1.5 font-mono text-xs tabular-nums focus:outline-none focus:ring-2 focus:ring-apple-blue" /></label>
+            <label class="block space-y-1.5"><span class="block font-mono text-[10px] uppercase tracking-wider text-apple-sub dark:text-darkapple-sub">Y max</span><input id="prof_maxY" type="number" step="0.1" class="w-full rounded-lg bg-apple-elevated/70 dark:bg-darkapple-elevated border border-apple-border dark:border-darkapple-border px-2.5 py-1.5 font-mono text-xs tabular-nums focus:outline-none focus:ring-2 focus:ring-apple-blue" /></label>
+            <label class="block space-y-1.5"><span class="block font-mono text-[10px] uppercase tracking-wider text-apple-sub dark:text-darkapple-sub">Z min</span><input id="prof_minZ" type="number" step="0.01" class="w-full rounded-lg bg-apple-elevated/70 dark:bg-darkapple-elevated border border-apple-border dark:border-darkapple-border px-2.5 py-1.5 font-mono text-xs tabular-nums focus:outline-none focus:ring-2 focus:ring-apple-blue" /></label>
+            <label class="block space-y-1.5"><span class="block font-mono text-[10px] uppercase tracking-wider text-apple-sub dark:text-darkapple-sub">Z max</span><input id="prof_maxZ" type="number" step="0.01" class="w-full rounded-lg bg-apple-elevated/70 dark:bg-darkapple-elevated border border-apple-border dark:border-darkapple-border px-2.5 py-1.5 font-mono text-xs tabular-nums focus:outline-none focus:ring-2 focus:ring-apple-blue" /></label>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="profileApplyBtn" type="button" class="px-3.5 py-1.5 rounded-full bg-apple-blue dark:bg-darkapple-blue hover:bg-apple-blueHover text-white text-xs font-semibold shadow-sm transition">Apply</button>
+            <button id="profileResetBtn" type="button" class="px-3.5 py-1.5 rounded-full border border-apple-border dark:border-darkapple-border text-xs font-semibold hover:border-apple-blue transition">Reset to U1</button>
+            <span id="profileStatus" class="font-mono text-[11px] text-apple-sub dark:text-darkapple-sub leading-relaxed"></span>
+          </div>
+        </div>
+      </details>
     </section>
 
     <!-- OPEN-SOURCE FOOTER -->
     <footer class="pt-4 pb-8 border-t border-apple-border dark:border-darkapple-border flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-apple-sub dark:text-darkapple-sub">
       <div>&copy; 2026 orhan.prints · MIT License</div>
-      <div>Always home (<code class="font-mono">G28</code>) first · Run generated G-code at your own risk</div>
+      <div>Home (<code class="font-mono">G28</code>) first · Use at your own risk</div>
     </footer>
 
   </main>
@@ -480,7 +540,7 @@
      */
 
     // ----------------------------------------------------------------------------
-    // 1. AUTHENTIC MUSICAL SCORES (CALIBRATED FOR STEPPER SWEET SPOT)
+    // 1. AUTHENTIC MUSICAL SCORES (TUNED FOR THE STEPPER SWEET SPOT)
     // ----------------------------------------------------------------------------
     function buildRunawayScore() {
       const b = 60 / 85;
@@ -793,13 +853,47 @@
     // ----------------------------------------------------------------------------
     const STACCATO_STEPS = [0, 15, 30, 45, 60];
 
-    const CENTER_X = 135.0;
-    const CENTER_Y = 135.0;
-    const CENTER_Z = 15.0;
-    const MIN_X = 102.0, MAX_X = 168.0;
-    const MIN_Y = 98.0,  MAX_Y = 172.0;
-    const MIN_Z = 12.8,  MAX_Z = 17.2;
+    // Geometry is a profile, not a hardcoded machine. The defaults are the U1's
+    // 270 mm bed and the box every song is compiled into; the leg caps are derived
+    // from the box, so a smaller profile can only make the motion safer.
+    const PRINTER_KEY = 'orhan_prints_printer_v1';
+    const PRINTER_DEFAULTS = {
+      bedX: 270, bedY: 270,
+      minX: 102, maxX: 168, minY: 98, maxY: 172, minZ: 12.8, maxZ: 17.2
+    };
+    let PRINTER = { ...PRINTER_DEFAULTS };
+    let CENTER_X = 135, CENTER_Y = 135, CENTER_Z = 15;
+    let MIN_X = 102, MAX_X = 168, MIN_Y = 98, MAX_Y = 172, MIN_Z = 12.8, MAX_Z = 17.2;
+    let LEG_MAX_XY_MM = 16;
+    let LEG_MAX_Z_MM = 1.2;
 
+    function applyPrinterGeometry() {
+      MIN_X = PRINTER.minX; MAX_X = PRINTER.maxX;
+      MIN_Y = PRINTER.minY; MAX_Y = PRINTER.maxY;
+      MIN_Z = PRINTER.minZ; MAX_Z = PRINTER.maxZ;
+      CENTER_X = Number(((MIN_X + MAX_X) / 2).toFixed(1));
+      CENTER_Y = Number(((MIN_Y + MAX_Y) / 2).toFixed(1));
+      CENTER_Z = Number(((MIN_Z + MAX_Z) / 2).toFixed(1));
+      // Half a box span is the geometric limit for one leg; beyond it a reversal
+      // can land outside. The caps never exceed the old fixed 16 mm / 1.2 mm.
+      LEG_MAX_XY_MM = Math.min(16, (MAX_X - MIN_X) / 2, (MAX_Y - MIN_Y) / 2);
+      LEG_MAX_Z_MM = Math.min(1.2, (MAX_Z - MIN_Z) / 2);
+    }
+
+    function readPrinterProfile() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(PRINTER_KEY) || 'null');
+        if (saved && Number.isFinite(saved.bedX) && Number.isFinite(saved.maxX)) {
+          PRINTER = { ...PRINTER_DEFAULTS, ...saved };
+        }
+      } catch (err) {}
+      applyPrinterGeometry();
+    }
+    readPrinterProfile();
+
+    // A stepper's pitch is its step rate, so
+    //   velocity(mm/s) = K * target(Hz)   and   K = 1 / (steps per mm).
+    // These are the shipped values for the Snapmaker U1.
     const K_XY = 0.1818;
     const K_Z  = 0.0072;
     const MIN_PINGPONG_LEG_SEC = 0.080;
@@ -815,6 +909,10 @@
       staccatoMs: 15,
       accel: 15000,
       octaveShift: 0,
+      autoFit: false,
+      autoShift: 0,
+      imported: null,
+      importName: '',
       lowVolumeSensitivity: false,
       continuousGlide: false,
       customAudioCache: null,
@@ -828,8 +926,76 @@
       rafId: null,
       audioCtx: null,
       activeAudioNodes: [],
-      wfDragMode: null
+      wfDragMode: null,
+      noteView: null,
+      lastPreset: 'runaway',
+      customMidi: null,
+      customMidiTrack: 'all'
     };
+
+    // ----------------------------------------------------------------------------
+    // 2b. REMEMBERED SOUND SETTINGS
+    // ----------------------------------------------------------------------------
+    const SETTINGS_KEY = 'orhan_prints_settings_v1';
+    const BUILTIN_PRESET_KEYS = ['runaway', 'turkish_march', 'imperial_march', 'rickroll'];
+
+    function loadSettings() {
+      const defaults = {
+        voiceMode: '3track',
+        staccatoMs: 15,
+        accel: 15000,
+        octaveShift: 0,
+        autoFit: false,
+        continuousGlide: false,
+        lowVolumeSensitivity: false,
+        outputTab: 'console',
+        activePreset: 'runaway'
+      };
+      try {
+        const saved = JSON.parse(localStorage.getItem(SETTINGS_KEY) || 'null');
+        if (!saved || typeof saved !== 'object') return defaults;
+        const out = { ...defaults };
+        if (['3track', '2track', 'loudY'].includes(saved.voiceMode)) out.voiceMode = saved.voiceMode;
+        if (STACCATO_STEPS.includes(Number(saved.staccatoMs))) out.staccatoMs = Number(saved.staccatoMs);
+        if ([10000, 15000, 20000].includes(Number(saved.accel))) out.accel = Number(saved.accel);
+        if ([-1, 0, 1].includes(Number(saved.octaveShift))) out.octaveShift = Number(saved.octaveShift);
+        if (typeof saved.autoFit === 'boolean') out.autoFit = saved.autoFit;
+        if (typeof saved.continuousGlide === 'boolean') out.continuousGlide = saved.continuousGlide;
+        if (typeof saved.lowVolumeSensitivity === 'boolean') out.lowVolumeSensitivity = saved.lowVolumeSensitivity;
+        if (['console', 'macro'].includes(saved.outputTab)) out.outputTab = saved.outputTab;
+        if (BUILTIN_PRESET_KEYS.includes(saved.activePreset)) out.activePreset = saved.activePreset;
+        return out;
+      } catch (err) {
+        return defaults;
+      }
+    }
+
+    function saveSettings() {
+      try {
+        localStorage.setItem(SETTINGS_KEY, JSON.stringify({
+          voiceMode: state.voiceMode,
+          staccatoMs: state.staccatoMs,
+          accel: state.accel,
+          octaveShift: state.octaveShift,
+          autoFit: state.autoFit,
+          continuousGlide: state.continuousGlide,
+          lowVolumeSensitivity: state.lowVolumeSensitivity,
+          outputTab: state.outputTab,
+          activePreset: state.lastPreset
+        }));
+      } catch (err) {}
+    }
+
+    const SAVED_SETTINGS = loadSettings();
+    state.voiceMode = SAVED_SETTINGS.voiceMode;
+    state.staccatoMs = SAVED_SETTINGS.staccatoMs;
+    state.accel = SAVED_SETTINGS.accel;
+    state.octaveShift = SAVED_SETTINGS.octaveShift;
+    state.autoFit = SAVED_SETTINGS.autoFit;
+    state.continuousGlide = SAVED_SETTINGS.continuousGlide;
+    state.lowVolumeSensitivity = SAVED_SETTINGS.lowVolumeSensitivity;
+    state.outputTab = SAVED_SETTINGS.outputTab;
+    state.lastPreset = SAVED_SETTINGS.activePreset;
 
     // ----------------------------------------------------------------------------
     // 3. CLIENT-SIDE MIDI & STEREO L+R AUDIO (MP3/WAV) PARSERS
@@ -908,7 +1074,7 @@
               const startTick = activeNotes.get(key);
               activeNotes.delete(key);
               if (tick > startTick) {
-                rawNoteEvents.push({ startTick, endTick: tick, note });
+                rawNoteEvents.push({ startTick, endTick: tick, note, track: trk });
               }
             }
           } else if (cmd === 0xA0 || cmd === 0xB0 || cmd === 0xE0) {
@@ -951,37 +1117,57 @@
         .map(n => ({
           start: tickToSeconds(n.startTick),
           end: tickToSeconds(n.endTick),
-          note: n.note
+          note: n.note,
+          track: n.track
         }))
         .filter(n => n.end - n.start >= 0.03);
 
-      if (timedNotes.length === 0) {
-        return buildRunawayScore();
+      function buildSlices(notes) {
+        const boundaries = new Set();
+        notes.forEach(n => {
+          boundaries.add(Number(n.start.toFixed(3)));
+          boundaries.add(Number(n.end.toFixed(3)));
+        });
+        const sortedTimes = Array.from(boundaries).sort((a, b) => a - b);
+        const slices = [];
+        for (let i = 0; i < sortedTimes.length - 1; i++) {
+          const s = sortedTimes[i];
+          const e = sortedTimes[i + 1];
+          const dur = e - s;
+          if (dur < 0.03) continue;
+          const mid = (s + e) / 2;
+          const active = notes
+            .filter(n => n.start <= mid && n.end >= mid)
+            .map(n => n.note);
+          if (active.length > 0) {
+            const unique = Array.from(new Set(active)).sort((a, b) => b - a);
+            slices.push({ start: s, dur, notes: unique });
+          }
+        }
+        return slices;
       }
 
-      const boundaries = new Set();
-      timedNotes.forEach(n => {
-        boundaries.add(Number(n.start.toFixed(3)));
-        boundaries.add(Number(n.end.toFixed(3)));
-      });
-      const sortedTimes = Array.from(boundaries).sort((a, b) => a - b);
+      const events = buildSlices(timedNotes);
+      if (events.length === 0) {
+        return { events: buildRunawayScore(), tracks: [] };
+      }
 
-      const slices = [];
-      for (let i = 0; i < sortedTimes.length - 1; i++) {
-        const s = sortedTimes[i];
-        const e = sortedTimes[i + 1];
-        const dur = e - s;
-        if (dur < 0.03) continue;
-        const mid = (s + e) / 2;
-        const active = timedNotes
-          .filter(n => n.start <= mid && n.end >= mid)
-          .map(n => n.note);
-        if (active.length > 0) {
-          const unique = Array.from(new Set(active)).sort((a, b) => b - a);
-          slices.push({ start: s, dur, notes: unique });
+      // Keep one entry per instrument track so the page can offer a melody-only view.
+      const byTrack = new Map();
+      for (const n of timedNotes) {
+        if (!byTrack.has(n.track)) byTrack.set(n.track, []);
+        byTrack.get(n.track).push(n);
+      }
+
+      const tracks = [];
+      for (const [index, notes] of Array.from(byTrack.entries()).sort((a, b) => a[0] - b[0])) {
+        const trackEvents = buildSlices(notes);
+        if (trackEvents.length) {
+          tracks.push({ index, events: trackEvents, noteCount: notes.length });
         }
       }
-      return slices;
+
+      return { events, tracks };
     }
 
     function extractNotesFromStereoMix(monoData, sampleRate, lowVolumeMode) {
@@ -1121,14 +1307,165 @@
     // ----------------------------------------------------------------------------
     // 4. COREXY + Z-BED ZERO-DRIFT KINEMATICS & G-CODE COMPILER
     // ----------------------------------------------------------------------------
-    function midiToFreq(midi, octaveShift) {
-      let shifted = midi + octaveShift * 12;
+    // ----------------------------------------------------------------------------
+    // 4b. IMPORTED G-CODE — play a file the app did not generate
+    // ----------------------------------------------------------------------------
+    // Feedrate is speed and speed is pitch, so the compiler runs backwards:
+    //   fA = |vx + vy| / K_XY   fB = |vx - vy| / K_XY   fZ = |vz| / K_Z
+    // Travel is kept for the sound (a rapid really is audible) but left out of the
+    // Note Map, where it would just be a wall of noise.
+    const IMPORT_MAX_MOVES = 8000;
+    const IMPORT_PREVIEW_SEC = 40;
+
+    function parseGcodeMoves(text) {
+      const moves = [];
+      let rel = false, x = CENTER_X, y = CENTER_Y, z = CENTER_Z, feed = 0, t = 0, truncated = false;
+      for (const raw of String(text || '').split(/\r?\n/)) {
+        const line = raw.replace(/;.*$/, '').trim();
+        if (!line) continue;
+        if (/^G90\b/i.test(line)) { rel = false; continue; }
+        if (/^G91\b/i.test(line)) { rel = true; continue; }
+        if (!/^G[01]\b/i.test(line)) continue;
+        const arg = (letter) => {
+          const m = new RegExp('(?:^|[\\s])' + letter + '\\s*(-?\\d*\\.?\\d+)', 'i').exec(line);
+          return m ? parseFloat(m[1]) : null;
+        };
+        const nx = arg('X'), ny = arg('Y'), nz = arg('Z'), nf = arg('F');
+        if (nf !== null && nf > 0) feed = nf;
+        if (nx === null && ny === null && nz === null) continue;
+        const tx = nx === null ? x : (rel ? x + nx : nx);
+        const ty = ny === null ? y : (rel ? y + ny : ny);
+        const tz = nz === null ? z : (rel ? z + nz : nz);
+        const dx = tx - x, dy = ty - y, dz = tz - z;
+        x = tx; y = ty; z = tz;
+        const dist = Math.sqrt(dx * dx + dy * dy + dz * dz);
+        if (dist < 1e-5 || !(feed > 0)) continue;
+        const dur = dist / (feed / 60);
+        if (!(dur > 0.001)) continue;
+        const vx = dx / dur, vy = dy / dur, vz = dz / dur;
+        moves.push({
+          type: 'move',
+          start: t,
+          dur,
+          dx, dy, dz,
+          x, y, z,
+          f: Math.round(feed),
+          fA: Math.abs(vx + vy) / K_XY,
+          fB: Math.abs(vx - vy) / K_XY,
+          fZ: Math.abs(vz) / K_Z,
+          travel: dist > 40
+        });
+        t += dur;
+        if (moves.length >= IMPORT_MAX_MOVES) { truncated = true; break; }
+      }
+      return { moves, duration: t, truncated };
+    }
+
+    function importedEvents(moves) {
+      const events = [];
+      let prev = null;
+      for (const m of moves || []) {
+        if (m.travel || !(m.fA > 0)) continue;
+        const midi = midiFold(Math.round(hzToMidi(m.fA)), 0);
+        if (prev && Math.abs(prev.start + prev.dur - m.start) < 0.006 && Math.abs(prev.hz - m.fA) < 1) {
+          prev.dur += m.dur;
+        } else {
+          prev = { start: m.start, dur: m.dur, notes: [midi], hz: m.fA };
+          events.push(prev);
+        }
+      }
+      return events.map(ev => ({ start: ev.start, dur: ev.dur, notes: ev.notes }));
+    }
+
+    function loadImportedGcode(text, name) {
+      const parsed = parseGcodeMoves(text);
+      const statusEl = document.getElementById('importStatus');
+      if (!parsed.moves.length) {
+        if (statusEl) statusEl.textContent = 'No timed moves in that file — every G1 needs a feedrate (F) before it.';
+        return;
+      }
+      stopPlayback();
+      state.imported = { text, moves: parsed.moves };
+      state.importName = name || 'imported.gcode';
+      state.activeKey = 'imported';
+      state.rawEvents = importedEvents(parsed.moves);
+      state.totalDuration = Number(Math.max(0.5, parsed.duration).toFixed(1));
+      state.trimStart = 0;
+      state.trimEnd = Number(Math.min(state.totalDuration, IMPORT_PREVIEW_SEC).toFixed(1));
+      state.playOffsetSec = 0;
+      state.waveformBars = computeWaveformFromEvents(state.rawEvents, state.totalDuration);
+      document.querySelectorAll('.preset-btn').forEach(btn => {
+        btn.classList.remove('border-apple-blue', 'dark:border-darkapple-blue', 'bg-apple-blue', 'dark:bg-darkapple-blue', 'text-white', 'shadow-sm');
+        btn.classList.add('bg-apple-elevated/70', 'dark:bg-darkapple-elevated/60');
+      });
+      const fileEl = document.getElementById('fileStatusText');
+      if (fileEl) fileEl.textContent = state.importName;
+      if (statusEl) {
+        const secs = Math.round(parsed.duration);
+        statusEl.textContent = `${state.importName} — ${parsed.moves.length} moves, ${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, '0')}` +
+          (parsed.truncated ? ` (first ${IMPORT_MAX_MOVES})` : '') +
+          (parsed.duration > IMPORT_PREVIEW_SEC + 0.5
+            ? ` · playing the first ${state.trimEnd.toFixed(0)} s, trim for more`
+            : ' · playing all of it') +
+          ' · Copy/Export = full file';
+      }
+      syncTrimUI();
+      compileTrackToGcode();
+      refreshAutoFitBadge();
+      refreshSourceUI();
+    }
+
+    function compileImported() {
+      const clipStart = state.trimStart;
+      const clipEnd = Math.max(state.trimStart + 0.1, state.trimEnd);
+      const moves = [];
+      for (const m of state.imported.moves) {
+        const s = Math.max(m.start, clipStart);
+        const e = Math.min(m.start + m.dur, clipEnd);
+        if (e - s <= 0.004) continue;
+        moves.push({ ...m, start: s - clipStart, dur: e - s });
+      }
+      state.compiledMoves = moves;
+      state.consoleGcode = state.imported.text;
+      state.macroGcode = state.imported.text;
+      state.noteView = null;
+      renderGcodeOutput();
+      drawWaveform();
+      drawBedPreview(state.playOffsetSec);
+      drawNoteRoll(state.playOffsetSec);
+    }
+    // The octave selector plus the auto-fit shift, in semitones.
+    function transposeSemitones() {
+      return state.octaveShift * 12 + (state.autoFit ? state.autoShift : 0);
+    }
+
+    // Aim a song's median note at ~392 Hz (G4), in the middle of the band a
+    // stepper plays loudest. Whole semitones, and midiToFreq folds the result into
+    // the playable range, so the search is over folded results, not raw pitches.
+    function autoFitShift(events) {
+      const notes = [];
+      for (const ev of events || []) for (const n of ev.notes) notes.push(n);
+      if (!notes.length) return 0;
+      notes.sort((a, b) => a - b);
+      const median = notes[Math.floor(notes.length / 2)];
+      let best = 0, bestErr = Infinity;
+      for (let shift = -24; shift <= 24; shift++) {
+        const err = Math.abs(12 * Math.log2(midiToFreq(median, shift) / 392));
+        if (err < bestErr) { bestErr = err; best = shift; }
+      }
+      return best;
+    }
+
+    function midiToFreq(midi, semitones) {
+      let shifted = midi + semitones;
       while (shifted < 41) shifted += 12;
       while (shifted > 93) shifted -= 12;
       return 440 * Math.pow(2, (shifted - 69) / 12);
     }
 
     function compileTrackToGcode() {
+      if (state.imported) { compileImported(); return; }
+      state.autoShift = autoFitShift(state.rawEvents);
       const gapSec = state.staccatoMs / 1000;
       const clipped = state.rawEvents
         .filter(ev => (ev.start + ev.dur) > state.trimStart && ev.start < state.trimEnd)
@@ -1186,9 +1523,10 @@
           leadMidi = sorted[0] + 12;
         }
 
-        const f1 = midiToFreq(leadMidi, state.octaveShift);
-        const f2 = harmMidi !== null ? midiToFreq(harmMidi, state.octaveShift) : 0;
-        const f3 = bassMidi !== null ? midiToFreq(bassMidi, state.octaveShift) : 0;
+        const semis = transposeSemitones();
+        const f1 = midiToFreq(leadMidi, semis);
+        const f2 = harmMidi !== null ? midiToFreq(harmMidi, semis) : 0;
+        const f3 = bassMidi !== null ? midiToFreq(bassMidi, semis) : 0;
 
         let fA = f1;
         let fB = 0;
@@ -1208,23 +1546,31 @@
           fZ = f3 > 0 ? f3 : 0;
         }
 
+        const vA = K_XY * fA;
+        const vB = K_XY * fB;
+        const vZ = K_Z * fZ;
+
         let numLegs = 1;
         if (state.continuousGlide) {
-          const totalDA = K_XY * fA * playDur;
-          const totalDB = K_XY * fB * playDur;
-          const totalDZ = K_Z * fZ * playDur;
+          const totalDA = vA * playDur;
+          const totalDB = vB * playDur;
+          const totalDZ = vZ * playDur;
           const maxSpanXY = (totalDA + totalDB) / 2;
           numLegs = Math.max(1, Math.ceil(Math.max(maxSpanXY / 24.0, totalDZ / 1.5)));
         } else {
           numLegs = Math.max(1, Math.round(playDur / MIN_PINGPONG_LEG_SEC));
         }
+
+        // Split the note into more legs rather than shortening the move: the speed
+        // (and so the pitch) stays identical while every leg stays inside the box.
+        const maxLegDur = Math.min(
+          2 * LEG_MAX_XY_MM / Math.max(1e-9, vA + vB),
+          vZ > 0 ? LEG_MAX_Z_MM / vZ : Infinity
+        );
+        numLegs = Math.max(numLegs, Math.ceil(playDur / maxLegDur));
         const legDur = playDur / numLegs;
 
         for (let leg = 0; leg < numLegs; leg++) {
-          const vA = K_XY * fA;
-          const vB = K_XY * fB;
-          const vZ = K_Z * fZ;
-
           const dA = vA * legDur;
           const dB = vB * legDur;
           const dZ = vZ * legDur;
@@ -1369,9 +1715,11 @@
         indentedBody
       ].join('\n');
 
+      state.noteView = null;
       renderGcodeOutput();
       drawWaveform();
       drawBedPreview(state.playOffsetSec);
+      drawNoteRoll();
     }
 
     function renderGcodeOutput() {
@@ -1382,6 +1730,49 @@
     // ----------------------------------------------------------------------------
     // 5. RESONANT STEPPER WEBAUDIO SYNTH & 2D KINEMATIC SIMULATION
     // ----------------------------------------------------------------------------
+    // A stepper is not an oscillator. Every microstep is a torque impulse into the
+    // belt, pulley and frame, so what you actually hear is a dense harmonic stack
+    // (bright at low step rates, rolling off as the step rate climbs), shaped by two
+    // hard frame resonances, plus a settle transient at each note onset and a
+    // backlash clack every time the belt reverses. These tables are the harmonic
+    // envelopes used to build one PeriodicWave per motor; index 0 is the fundamental.
+    const MOTOR_TIMBRE = {
+      A: [1, 0.616, 0.464, 0.379, 0.324, 0.285, 0.256, 0.233, 0.215, 0.2, 0.187, 0.176, 0.166, 0.158, 0.15, 0.144],
+      B: [1, 0.55, 0.52, 0.34, 0.28, 0.23, 0.19, 0.16, 0.14, 0.12, 0.1, 0.09, 0.08, 0.07, 0.06, 0.05],
+      Z: [1, 0.5, 0.28, 0.16, 0.1, 0.06, 0.04, 0.025]
+    };
+
+    function makeStepperWave(audioCtx, table) {
+      const real = new Float32Array(table.length + 1);
+      const imag = new Float32Array(table.length + 1);
+      for (let n = 1; n <= table.length; n++) imag[n] = table[n - 1];
+      return audioCtx.createPeriodicWave(real, imag);
+    }
+
+    function makeNoiseBuffer(audioCtx, seconds) {
+      const len = Math.max(1, Math.floor(audioCtx.sampleRate * seconds));
+      const buffer = audioCtx.createBuffer(1, len, audioCtx.sampleRate);
+      const data = buffer.getChannelData(0);
+      let lp = 0;
+      for (let i = 0; i < len; i++) {
+        const white = Math.random() * 2 - 1;
+        lp = 0.94 * lp + 0.06 * white; // gentle low-pass: belt & rail rumble
+        data[i] = white * 0.55 + lp * 2.2;
+      }
+      return buffer;
+    }
+
+    function makeSoftClipCurve(amount) {
+      const n = 1024;
+      const curve = new Float32Array(n);
+      const norm = Math.tanh(amount);
+      for (let i = 0; i < n; i++) {
+        const x = (i / (n - 1)) * 2 - 1;
+        curve[i] = Math.tanh(x * amount) / norm;
+      }
+      return curve;
+    }
+
     function stopPlayback() {
       state.isPlaying = false;
       if (state.rafId) {
@@ -1432,10 +1823,26 @@
         const now = ctx.currentTime + lookahead;
         const offset = state.playOffsetSec;
 
-        const bodyFilter = ctx.createBiquadFilter();
-        bodyFilter.type = 'lowpass';
-        bodyFilter.frequency.setValueAtTime(2200, now);
-        bodyFilter.Q.setValueAtTime(1.4, now);
+        // ---- Mechanical signal chain: belts -> frame resonances -> mix ----
+        const mixBus = ctx.createGain();
+        mixBus.gain.setValueAtTime(0.9, now);
+
+        const frameLow = ctx.createBiquadFilter();
+        frameLow.type = 'peaking';
+        frameLow.frequency.setValueAtTime(340, now);
+        frameLow.Q.setValueAtTime(1.1, now);
+        frameLow.gain.setValueAtTime(6, now);
+
+        const frameHigh = ctx.createBiquadFilter();
+        frameHigh.type = 'peaking';
+        frameHigh.frequency.setValueAtTime(1250, now);
+        frameHigh.Q.setValueAtTime(1.8, now);
+        frameHigh.gain.setValueAtTime(4, now);
+
+        const airFilter = ctx.createBiquadFilter();
+        airFilter.type = 'lowpass';
+        airFilter.frequency.setValueAtTime(4800, now);
+        airFilter.Q.setValueAtTime(0.7, now);
 
         const compressor = ctx.createDynamicsCompressor();
         compressor.threshold.setValueAtTime(-16, now);
@@ -1444,9 +1851,33 @@
         compressor.attack.setValueAtTime(0.005, now);
         compressor.release.setValueAtTime(0.12, now);
 
-        bodyFilter.connect(compressor);
+        mixBus.connect(frameLow);
+        frameLow.connect(frameHigh);
+        frameHigh.connect(airFilter);
+        airFilter.connect(compressor);
         compressor.connect(ctx.destination);
-        state.activeAudioNodes.push(bodyFilter, compressor);
+
+        // Z-bed voice: a soft-clipped steel plate, so it thuds and rattles
+        // instead of sounding like a clean tone.
+        const bedBus = ctx.createGain();
+        bedBus.gain.setValueAtTime(0.95, now);
+        const bedClip = ctx.createWaveShaper();
+        bedClip.curve = makeSoftClipCurve(2.4);
+        bedClip.oversample = '2x';
+        const bedLow = ctx.createBiquadFilter();
+        bedLow.type = 'lowpass';
+        bedLow.frequency.setValueAtTime(620, now);
+        bedLow.Q.setValueAtTime(1.5, now);
+        bedBus.connect(bedClip);
+        bedClip.connect(bedLow);
+        bedLow.connect(mixBus);
+
+        const waveA = makeStepperWave(ctx, MOTOR_TIMBRE.A);
+        const waveB = makeStepperWave(ctx, MOTOR_TIMBRE.B);
+        const waveZ = makeStepperWave(ctx, MOTOR_TIMBRE.Z);
+        const noiseBuffer = makeNoiseBuffer(ctx, 1.2);
+
+        state.activeAudioNodes.push(mixBus, frameLow, frameHigh, airFilter, compressor, bedBus, bedClip, bedLow);
 
         const mergedAudioSegments = [];
         for (const m of state.compiledMoves) {
@@ -1479,30 +1910,106 @@
           if (relDur <= 0.008) continue;
 
           const voices = [];
-          if (seg.fA > 0) voices.push({ f: seg.fA, gain: 0.24, type: 'sawtooth' });
-          if (seg.fB > 0 && Math.abs(seg.fB - seg.fA) > 1) voices.push({ f: seg.fB, gain: 0.17, type: 'triangle' });
-          if (seg.fZ > 0) voices.push({ f: seg.fZ, gain: 0.20, type: 'triangle' });
+          if (seg.fA > 0) voices.push({ f: seg.fA, wave: waveA, gain: 0.26, detune: 0, bed: false });
+          if (seg.fB > 0 && Math.abs(seg.fB - seg.fA) > 1) voices.push({ f: seg.fB, wave: waveB, gain: 0.19, detune: 5, bed: false });
+          if (seg.fZ > 0) voices.push({ f: seg.fZ, wave: waveZ, gain: 0.30, detune: -4, bed: true });
 
           for (const v of voices) {
             const osc = ctx.createOscillator();
+            const tone = ctx.createBiquadFilter();
             const gain = ctx.createGain();
-            osc.type = v.type;
-            osc.frequency.setValueAtTime(v.f, now + relStart);
+            const t0 = now + relStart;
 
-            const attackEnd = now + relStart + Math.min(0.012, relDur * 0.25);
-            const releaseStart = now + relStart + Math.max(0.012, relDur - 0.015);
+            osc.setPeriodicWave(v.wave);
+            osc.detune.setValueAtTime(v.detune, t0);
+            osc.frequency.setValueAtTime(v.f, t0);
 
-            gain.gain.setValueAtTime(0.0001, now + relStart);
-            gain.gain.linearRampToValueAtTime(v.gain, attackEnd);
-            gain.gain.setValueAtTime(v.gain, releaseStart);
-            gain.gain.exponentialRampToValueAtTime(0.0001, now + relStart + relDur);
+            // A step rate puts its energy into harmonics that climb out of the
+            // audible band, so brighten low notes and darken high ones.
+            tone.type = 'lowpass';
+            tone.Q.setValueAtTime(0.9, t0);
+            tone.frequency.setValueAtTime(
+              v.bed ? Math.min(2600, 800 + v.f * 3) : Math.min(11000, 1500 + v.f * 5.5),
+              t0
+            );
 
-            osc.connect(gain);
-            gain.connect(bodyFilter);
-            osc.start(now + relStart);
-            osc.stop(now + relStart + relDur + 0.015);
-            state.activeAudioNodes.push(osc, gain);
+            // Low step rates hit harder per impulse, so lift quiet bass notes.
+            const amp = v.gain * (v.bed ? 1 : Math.min(1.15, Math.max(0.5, 1.2 - v.f / 1800)));
+
+            const attackEnd = t0 + Math.min(0.008, relDur * 0.3);
+            const releaseStart = t0 + Math.max(attackEnd - t0, relDur - Math.min(0.03, relDur * 0.5));
+
+            gain.gain.setValueAtTime(0.0001, t0);
+            gain.gain.linearRampToValueAtTime(amp, attackEnd);
+            gain.gain.setValueAtTime(amp, releaseStart);
+            gain.gain.exponentialRampToValueAtTime(0.0001, t0 + relDur);
+
+            osc.connect(tone);
+            tone.connect(gain);
+            gain.connect(v.bed ? bedBus : mixBus);
+            osc.start(t0);
+            osc.stop(t0 + relDur + 0.02);
+            state.activeAudioNodes.push(osc, tone, gain);
           }
+
+          // Belt/frame settle: a short broadband chirp that collapses into a low
+          // rumble as each motor snaps onto its new step rate.
+          {
+            const t0 = now + relStart;
+            const src = ctx.createBufferSource();
+            const band = ctx.createBiquadFilter();
+            const ng = ctx.createGain();
+            src.buffer = noiseBuffer;
+            band.type = 'bandpass';
+            band.Q.setValueAtTime(1.1, t0);
+            const topHz = Math.min(5200, 1400 + Math.max(seg.fA, seg.fB, seg.fZ) * 2.2);
+            band.frequency.setValueAtTime(topHz, t0);
+            band.frequency.exponentialRampToValueAtTime(520, t0 + Math.min(0.09, relDur));
+
+            const nAmp = 0.05 * Math.min(1, relDur / 0.04);
+            ng.gain.setValueAtTime(0.0001, t0);
+            ng.gain.linearRampToValueAtTime(nAmp, t0 + 0.004);
+            ng.gain.exponentialRampToValueAtTime(0.006, t0 + Math.min(0.12, relDur));
+            if (relDur > 0.16) ng.gain.setValueAtTime(0.006, t0 + relDur - 0.02);
+            ng.gain.exponentialRampToValueAtTime(0.0001, t0 + relDur);
+
+            src.connect(band);
+            band.connect(ng);
+            ng.connect(mixBus);
+            src.start(t0, Math.random() * 0.8, Math.min(0.4, relDur + 0.02));
+            src.stop(t0 + Math.min(0.4, relDur + 0.02));
+            state.activeAudioNodes.push(src, band, ng);
+          }
+        }
+
+        // Backlash clack where the belts reverse (every ping-pong leg boundary).
+        let clickBudget = 320;
+        let prevWasMove = false;
+        for (const m of state.compiledMoves) {
+          if (m.type !== 'move') { prevWasMove = false; continue; }
+          const relT = m.start - offset;
+          if (prevWasMove && clickBudget > 0 && relT > -0.01 && relT < clipDuration) {
+            clickBudget--;
+            const t0 = now + Math.max(0, relT);
+            const src = ctx.createBufferSource();
+            const hp = ctx.createBiquadFilter();
+            const cg = ctx.createGain();
+            src.buffer = noiseBuffer;
+            src.playbackRate.setValueAtTime(2.2, t0);
+            hp.type = 'highpass';
+            hp.frequency.setValueAtTime(1800, t0);
+            hp.Q.setValueAtTime(0.9, t0);
+            cg.gain.setValueAtTime(0.0001, t0);
+            cg.gain.linearRampToValueAtTime(0.035, t0 + 0.0015);
+            cg.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.022);
+            src.connect(hp);
+            hp.connect(cg);
+            cg.connect(mixBus);
+            src.start(t0, Math.random() * 0.6, 0.03);
+            src.stop(t0 + 0.03);
+            state.activeAudioNodes.push(src, hp, cg);
+          }
+          prevWasMove = true;
         }
       } catch (err) {
         // Fallback visual simulation continues even if audio device is locked
@@ -1525,6 +2032,7 @@
 
         state.playOffsetSec = elapsed;
         drawBedPreview(elapsed);
+        drawNoteRoll(elapsed);
         state.rafId = requestAnimationFrame(tick);
       }
 
@@ -1621,8 +2129,15 @@
       const isDark = document.documentElement.classList.contains('dark');
       const size = rect.width;
       const pad = 26;
+      // Draw the real bed, so a 300 x 250 machine is a rectangle, not a square.
+      const bedW = PRINTER.bedX;
+      const bedH = PRINTER.bedY;
       const bedPx = size - pad * 2;
-      const mmToPx = bedPx / 270;
+      const mmToPx = bedPx / Math.max(bedW, bedH);
+      const plateW = bedW * mmToPx;
+      const plateH = bedH * mmToPx;
+      const ox = pad + (bedPx - plateW) / 2;
+      const oy = pad + (bedPx - plateH) / 2;
 
       const bgCol = isDark ? '#141518' : '#F4F5F7';
       const plateCol = isDark ? '#1C1E22' : '#FFFFFF';
@@ -1639,22 +2154,25 @@
       ctx.strokeStyle = borderCol;
       ctx.lineWidth = 1.5;
       ctx.beginPath();
-      ctx.roundRect(pad, pad, bedPx, bedPx, 8);
+      ctx.roundRect(ox, oy, plateW, plateH, 8);
       ctx.fill();
       ctx.stroke();
 
       ctx.strokeStyle = gridCol;
       ctx.lineWidth = 1;
-      for (let mm = 10; mm < 270; mm += 10) {
-        const p = pad + mm * mmToPx;
-        ctx.beginPath();
-        ctx.moveTo(p, pad); ctx.lineTo(p, pad + bedPx);
-        ctx.moveTo(pad, p); ctx.lineTo(pad + bedPx, p);
-        ctx.stroke();
+      ctx.beginPath();
+      for (let mm = 10; mm < bedW; mm += 10) {
+        const p = ox + mm * mmToPx;
+        ctx.moveTo(p, oy); ctx.lineTo(p, oy + plateH);
       }
+      for (let mm = 10; mm < bedH; mm += 10) {
+        const p = oy + mm * mmToPx;
+        ctx.moveTo(ox, p); ctx.lineTo(ox + plateW, p);
+      }
+      ctx.stroke();
 
-      const safeX = pad + MIN_X * mmToPx;
-      const safeY = pad + (270 - MAX_Y) * mmToPx;
+      const safeX = ox + MIN_X * mmToPx;
+      const safeY = oy + (bedH - MAX_Y) * mmToPx;
       const safeW = (MAX_X - MIN_X) * mmToPx;
       const safeH = (MAX_Y - MIN_Y) * mmToPx;
 
@@ -1692,16 +2210,16 @@
         const trailStart = Math.max(0, activeIdx - 14);
         for (let i = trailStart; i <= activeIdx; i++) {
           const tm = state.compiledMoves[i];
-          const tx = pad + tm.x * mmToPx;
-          const ty = pad + (270 - tm.y) * mmToPx;
+          const tx = ox + tm.x * mmToPx;
+          const ty = oy + (bedH - tm.y) * mmToPx;
           if (i === trailStart) ctx.moveTo(tx, ty);
           else ctx.lineTo(tx, ty);
         }
         ctx.stroke();
       }
 
-      const headPxX = pad + curX * mmToPx;
-      const headPxY = pad + (270 - curY) * mmToPx;
+      const headPxX = ox + curX * mmToPx;
+      const headPxY = oy + (bedH - curY) * mmToPx;
 
       if (fZ > 0) {
         const pulse = (Math.sin(timeSec * 36) + 1) * 0.5;
@@ -1715,13 +2233,13 @@
       ctx.strokeStyle = gantryCol;
       ctx.lineWidth = 4;
       ctx.beginPath();
-      ctx.moveTo(pad, headPxY);
-      ctx.lineTo(pad + bedPx, headPxY);
+      ctx.moveTo(ox, headPxY);
+      ctx.lineTo(ox + plateW, headPxY);
       ctx.stroke();
 
       const pulleys = [
-        { x: pad, y: pad + bedPx, active: fA > 0, color: accentBlue, label: 'A' },
-        { x: pad + bedPx, y: pad + bedPx, active: fB > 0, color: '#F59E0B', label: 'B' }
+        { x: ox, y: oy + plateH, active: fA > 0, color: accentBlue, label: 'A' },
+        { x: ox + plateW, y: oy + plateH, active: fB > 0, color: '#F59E0B', label: 'B' }
       ];
       for (const p of pulleys) {
         ctx.fillStyle = p.active ? p.color : (isDark ? '#2C2C2E' : '#D1D1D6');
@@ -1745,9 +2263,9 @@
       ctx.fillStyle = textCol;
       ctx.font = '500 9px "SF Mono", ui-monospace, Menlo, monospace';
       ctx.textAlign = 'left';
-      ctx.fillText('0,0', pad, pad + bedPx + 14);
+      ctx.fillText('0,0', ox, oy + plateH + 14);
       ctx.textAlign = 'right';
-      ctx.fillText('270×270 mm', pad + bedPx, pad + bedPx + 14);
+      ctx.fillText(`${PRINTER.bedX}×${PRINTER.bedY} mm`, ox + plateW, oy + plateH + 14);
 
       const totalClip = Math.max(0.1, state.trimEnd - state.trimStart);
       document.getElementById('telPos').textContent = `X${curX.toFixed(1)} Y${curY.toFixed(1)} Z${curZ.toFixed(1)}`;
@@ -1758,13 +2276,251 @@
       document.getElementById('timelineScrubber').value = Math.min(1000, Math.round((timeSec / totalClip) * 1000));
     }
 
+    // Note helpers shared by the G-code reader and the note map.
+    function noteName(midi) {
+      const names = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
+      const m = Math.round(midi);
+      return names[((m % 12) + 12) % 12] + (Math.floor(m / 12) - 1);
+    }
+
+    function hzToMidi(hz) { return 69 + 12 * Math.log2(hz / 440); }
+
+    function midiFold(midi, octaveShift) {
+      let m = midi + octaveShift * 12;
+      while (m < 41) m += 12;
+      while (m > 93) m -= 12;
+      return m;
+    }
+
+    // The auto-fit badge lives in the audio UI, but every path that loads a
+    // track has to refresh it (an imported file is played as written).
+    let refreshAutoFitBadge = () => {};
+    let refreshSourceUI = () => {};
+
+    // ----------------------------------------------------------------------------
+    // 6c. NOTE MAP — every note on the timeline, including the ones that never play
+    // ----------------------------------------------------------------------------
+    function buildNoteView() {
+      const notes = [];
+      let played = 0, cut = 0, dropped = 0, poly = 0, folded = 0;
+
+      for (const ev of state.rawEvents) {
+        const start = ev.start;
+        const end = ev.start + ev.dur;
+        const inStart = Math.max(start, state.trimStart);
+        const inEnd = Math.min(end, state.trimEnd);
+        const inDur = inEnd - inStart;
+        const fullyOut = inDur <= 0.0005;
+        const tooShort = !fullyOut && inDur < 0.032;
+
+        const ranked = ev.notes.map((n, i) => ({ n, i })).sort((a, b) => b.n - a.n);
+        const roles = new Map();
+        if (ranked.length >= 3) {
+          roles.set(ranked[0].i, 'lead');
+          roles.set(ranked[1].i, 'harmony');
+          roles.set(ranked[ranked.length - 1].i, 'bass');
+        } else if (ranked.length === 2) {
+          if (ranked[1].n < 60) {
+            roles.set(ranked[0].i, 'lead');
+            roles.set(ranked[1].i, 'bass');
+          } else {
+            roles.set(ranked[0].i, 'lead');
+            roles.set(ranked[1].i, 'harmony');
+          }
+        } else if (ranked.length === 1) {
+          // An imported file keeps its own voice split; the compiler's bass/lead
+          // split only exists for generated songs.
+          roles.set(ranked[0].i, (!state.imported && ranked[0].n < 58) ? 'bass' : 'lead');
+        }
+
+        // Imported G-code is never transposed, so its map must ignore the octave
+        // selector and the auto-fit shift left over from the last generated song.
+        const semis = state.imported ? 0 : transposeSemitones();
+        const addBar = (midi, role) => {
+          const sounding = midiFold(midi, semis / 12);
+          // Folded means the playable-range wrap moved it; the octave selector and
+          // auto-fit are the intended transposition, not a fold.
+          const isFolded = sounding !== midi + semis;
+          let status = 'in';
+          if (fullyOut) status = 'outside';
+          else if (tooShort) status = 'dropped';
+          else if (role === 'poly') status = 'poly';
+
+          if (status === 'in') played++;
+          else if (status === 'outside') cut++;
+          else if (status === 'dropped') dropped++;
+          else poly++;
+          if (isFolded) folded++;
+
+          notes.push({ start, end, inStart, inEnd, midi: sounding, role, status, folded: isFolded });
+        };
+
+        ev.notes.forEach((n, i) => addBar(n, roles.get(i) || 'poly'));
+
+        // The compiler turns a lone low note into two voices: the note on the Z
+        // bed and the same note an octave up on X/Y. Imported files do not.
+        if (!state.imported && ranked.length === 1 && ranked[0].n < 58) addBar(ranked[0].n + 12, 'lead');
+      }
+
+      return { notes, played, cut, dropped, poly, folded };
+    }
+
+    function drawNoteRoll(timeSec) {
+      const canvas = document.getElementById('noteRollCanvas');
+      if (!canvas) return;
+      const rect = canvas.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+
+      const dpr = window.devicePixelRatio || 1;
+      canvas.width = Math.round(rect.width * dpr);
+      canvas.height = Math.round(rect.height * dpr);
+      const g = canvas.getContext('2d');
+      g.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const w = rect.width;
+      const h = rect.height;
+      const isDark = document.documentElement.classList.contains('dark');
+      g.clearRect(0, 0, w, h);
+
+      if (!state.noteView) state.noteView = buildNoteView();
+      const view = state.noteView;
+
+      const total = Math.max(0.1, state.totalDuration);
+      const padTop = 10;
+      const padBottom = 12;
+
+      let lo = 41, hi = 93;
+      for (const n of view.notes) {
+        if (n.midi < lo) lo = n.midi;
+        if (n.midi > hi) hi = n.midi;
+      }
+      lo = Math.max(21, lo - 1);
+      hi = Math.min(113, hi + 1);
+      if (hi - lo < 12) {
+        const mid = (lo + hi) / 2;
+        lo = Math.floor(mid - 6);
+        hi = Math.ceil(mid + 6);
+      }
+
+      const xOf = t => (t / total) * w;
+      const yOf = m => padTop + (h - padTop - padBottom) * (1 - (m - lo) / (hi - lo));
+
+      // Octave rails
+      g.font = '500 8px "SF Mono", ui-monospace, Menlo, monospace';
+      g.textAlign = 'left';
+      for (let m = Math.ceil(lo / 12) * 12; m <= hi; m += 12) {
+        const y = yOf(m);
+        g.strokeStyle = isDark ? 'rgba(255,255,255,0.07)' : 'rgba(0,0,0,0.07)';
+        g.lineWidth = 1;
+        g.beginPath();
+        g.moveTo(0, y);
+        g.lineTo(w, y);
+        g.stroke();
+        g.fillStyle = isDark ? 'rgba(255,255,255,0.30)' : 'rgba(0,0,0,0.30)';
+        g.fillText(`C${m / 12 - 1}`, 3, y - 2);
+      }
+
+      // Trim window
+      const x1 = xOf(state.trimStart);
+      const x2 = xOf(state.trimEnd);
+      g.fillStyle = isDark ? 'rgba(10,132,255,0.10)' : 'rgba(0,113,227,0.07)';
+      g.fillRect(x1, 0, Math.max(1, x2 - x1), h);
+      g.strokeStyle = isDark ? 'rgba(10,132,255,0.55)' : 'rgba(0,113,227,0.5)';
+      g.setLineDash([3, 3]);
+      g.beginPath();
+      g.moveTo(x1, 0); g.lineTo(x1, h);
+      g.moveTo(x2, 0); g.lineTo(x2, h);
+      g.stroke();
+      g.setLineDash([]);
+
+      if (!view.notes.length) {
+        g.fillStyle = isDark ? 'rgba(255,255,255,0.35)' : 'rgba(0,0,0,0.35)';
+        g.font = '500 10px "SF Mono", ui-monospace, Menlo, monospace';
+        g.textAlign = 'center';
+        g.fillText('No notes in this range', w / 2, h / 2);
+        return;
+      }
+
+      const rowH = (h - padTop - padBottom) / Math.max(8, hi - lo);
+      const barH = Math.max(2.5, Math.min(8, rowH * 2.1));
+      const roleColor = {
+        lead: isDark ? '#0A84FF' : '#0071E3',
+        harmony: '#F59E0B',
+        bass: '#10B981',
+        poly: '#EF4444'
+      };
+
+      for (const n of view.notes) {
+        const y = yOf(n.midi) - barH / 2;
+        const fullL = xOf(n.start);
+        const fullR = xOf(n.end);
+        const inL = xOf(n.inStart);
+        const inR = xOf(n.inEnd);
+
+        if (n.status === 'outside') {
+          g.fillStyle = isDark ? 'rgba(255,255,255,0.22)' : 'rgba(0,0,0,0.16)';
+          g.fillRect(fullL, y, Math.max(1.2, fullR - fullL), Math.max(1.6, barH));
+          continue;
+        }
+
+        if (n.status === 'poly') {
+          g.fillStyle = 'rgba(239,68,68,0.45)';
+          g.fillRect(fullL, y + barH / 2 - 0.9, Math.max(1.2, fullR - fullL), 1.8);
+          continue;
+        }
+
+        // The parts of the note the trim window removes
+        const ghost = isDark ? 'rgba(255,255,255,0.16)' : 'rgba(0,0,0,0.12)';
+        if (inL - fullL > 0.6) { g.fillStyle = ghost; g.fillRect(fullL, y, inL - fullL, barH); }
+        if (fullR - inR > 0.6) { g.fillStyle = ghost; g.fillRect(inR, y, fullR - inR, barH); }
+
+        g.fillStyle = n.status === 'dropped' ? 'rgba(239,68,68,0.85)' : (roleColor[n.role] || roleColor.lead);
+        g.beginPath();
+        g.roundRect(inL, y, Math.max(1.5, inR - inL), barH, 1.5);
+        g.fill();
+
+        if (n.folded) {
+          g.fillStyle = roleColor[n.role] || roleColor.lead;
+          g.beginPath();
+          g.moveTo(inL, y - 1.5);
+          g.lineTo(Math.min(inL + 5, inR), y - 1.5);
+          g.lineTo(inL + 2.5, y - 5);
+          g.closePath();
+          g.fill();
+        }
+      }
+
+      if (typeof timeSec === 'number' && timeSec >= 0) {
+        // timeSec counts from the trimmed start, but this map spans the whole
+        // track, so shift it into track time; otherwise the playhead appears to
+        // begin at 0:00 even though playback starts at the trim.
+        const px = xOf(Math.min(state.trimEnd, Math.max(state.trimStart, state.trimStart + timeSec)));
+        g.strokeStyle = isDark ? 'rgba(255,255,255,0.7)' : 'rgba(0,0,0,0.55)';
+        g.lineWidth = 1;
+        g.beginPath();
+        g.moveTo(px, 0);
+        g.lineTo(px, h);
+        g.stroke();
+      }
+
+      const stats = document.getElementById('noteRollStats');
+      if (stats) {
+        const droppedTotal = view.dropped + view.poly;
+        stats.textContent = `${view.played} play · ${view.cut} cut · ${droppedTotal} dropped · ${view.folded} folded`;
+      }
+    }
+
     // ----------------------------------------------------------------------------
     // 7. SONG LOADING, TRIM SYNC & UI EVENT BINDINGS
     // ----------------------------------------------------------------------------
     function loadSong(key, events, customBars = null) {
       stopPlayback();
+      state.imported = null;
+      state.importName = '';
       state.activeKey = key;
       state.rawEvents = events;
+      const importStatusEl = document.getElementById('importStatus');
+      if (importStatusEl) importStatusEl.textContent = 'Play any .gcode file exactly as written.';
 
       const maxTime = events.reduce((acc, ev) => Math.max(acc, ev.start + ev.dur), 0);
       state.totalDuration = Number(Math.max(0.5, maxTime).toFixed(1));
@@ -1784,8 +2540,14 @@
         }
       });
 
+      if (BUILTIN_PRESET_KEYS.includes(key)) {
+        state.lastPreset = key;
+        saveSettings();
+      }
       syncTrimUI();
       compileTrackToGcode();
+      refreshAutoFitBadge();
+      refreshSourceUI();
     }
 
     function syncTrimUI() {
@@ -1810,6 +2572,8 @@
 
       document.getElementById('fullTrackBadge').textContent = `(${total.toFixed(1)}s)`;
       document.getElementById('trimRangeDisplay').textContent = `${state.trimStart.toFixed(1)}s — ${state.trimEnd.toFixed(1)}s`;
+      const totalEl = document.getElementById('trimTotalValue');
+      if (totalEl) totalEl.textContent = (state.trimEnd - state.trimStart).toFixed(1);
     }
 
     document.addEventListener('DOMContentLoaded', () => {
@@ -1821,14 +2585,14 @@
         localStorage.setItem('orhan_prints_theme', willBeDark ? 'dark' : 'light');
         drawWaveform();
         drawBedPreview(state.playOffsetSec);
+        drawNoteRoll(state.playOffsetSec);
       });
 
       // Low-Volume Audio Sensitivity Toggle (with live re-analysis if audio file is loaded)
       const lowVolToggle = document.getElementById('lowVolToggle');
       const lowVolThumb = document.getElementById('lowVolThumb');
 
-      lowVolToggle.addEventListener('click', () => {
-        state.lowVolumeSensitivity = !state.lowVolumeSensitivity;
+      function renderLowVolume() {
         const active = state.lowVolumeSensitivity;
 
         lowVolToggle.setAttribute('aria-checked', active ? 'true' : 'false');
@@ -1839,6 +2603,11 @@
 
         lowVolThumb.classList.toggle('translate-x-5', active);
         lowVolThumb.classList.toggle('translate-x-0', !active);
+      }
+
+      function applyLowVolume(active) {
+        state.lowVolumeSensitivity = active;
+        renderLowVolume();
 
         if (state.customAudioCache) {
           const { monoData, sampleRate, bars, title } = state.customAudioCache;
@@ -1848,14 +2617,16 @@
             loadSong('custom', reExtracted, bars);
           }
         }
-      });
+        saveSettings();
+      }
+
+      lowVolToggle.addEventListener('click', () => applyLowVolume(!state.lowVolumeSensitivity));
 
       // Continuous Frequency Glide (Boundary-Bounce) Toggle
       const continuousGlideToggle = document.getElementById('continuousGlideToggle');
       const continuousGlideThumb = document.getElementById('continuousGlideThumb');
 
-      continuousGlideToggle.addEventListener('click', () => {
-        state.continuousGlide = !state.continuousGlide;
+      function renderGlide() {
         const active = state.continuousGlide;
 
         continuousGlideToggle.setAttribute('aria-checked', active ? 'true' : 'false');
@@ -1866,10 +2637,111 @@
 
         continuousGlideThumb.classList.toggle('translate-x-5', active);
         continuousGlideThumb.classList.toggle('translate-x-0', !active);
+      }
 
+      continuousGlideToggle.addEventListener('click', () => {
+        state.continuousGlide = !state.continuousGlide;
+        renderGlide();
         stopPlayback();
         compileTrackToGcode();
+        saveSettings();
       });
+
+      // Auto-fit register
+      const autoFitToggle = document.getElementById('autoFitToggle');
+      const autoFitThumb = document.getElementById('autoFitThumb');
+      const autoFitBadge = document.getElementById('autoFitBadge');
+
+      function renderAutoFit() {
+        const active = state.autoFit;
+        autoFitToggle.setAttribute('aria-checked', active ? 'true' : 'false');
+        autoFitToggle.classList.toggle('bg-apple-blue', active);
+        autoFitToggle.classList.toggle('dark:bg-darkapple-blue', active);
+        autoFitToggle.classList.toggle('bg-black/20', !active);
+        autoFitToggle.classList.toggle('dark:bg-white/20', !active);
+        autoFitThumb.classList.toggle('translate-x-5', active);
+        autoFitThumb.classList.toggle('translate-x-0', !active);
+        // An imported file is never transposed, so a semitone count would be a
+        // lie even if the switch is on.
+        autoFitBadge.textContent = state.activeKey === 'imported'
+          ? 'as written'
+          : (active ? `${state.autoShift > 0 ? '+' : ''}${state.autoShift} st` : 'off');
+      }
+
+      refreshAutoFitBadge = renderAutoFit;
+
+      autoFitToggle.addEventListener('click', () => {
+        state.autoFit = !state.autoFit;
+        stopPlayback();
+        compileTrackToGcode();
+        renderAutoFit();
+        saveSettings();
+      });
+
+      // Import any G-code file and hear it as written
+      const gcodeFileInput = document.getElementById('gcodeFileInput');
+      document.getElementById('importGcodeBtn').addEventListener('click', () => gcodeFileInput.click());
+      gcodeFileInput.addEventListener('change', async (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const statusEl = document.getElementById('importStatus');
+        if (statusEl) statusEl.textContent = `Reading ${file.name}…`;
+        try {
+          loadImportedGcode(await file.text(), file.name);
+        } catch (err) {
+          if (statusEl) statusEl.textContent = 'That file could not be read.';
+        }
+        e.target.value = '';
+        renderAutoFit();
+      });
+
+      // Printer profile (collapsed at the bottom of the page)
+      const profileIds = ['bedX', 'bedY', 'minX', 'maxX', 'minY', 'maxY', 'minZ', 'maxZ'];
+
+      function syncPrinterUI() {
+        for (const id of profileIds) {
+          const el = document.getElementById('prof_' + id);
+          if (el) el.value = PRINTER[id];
+        }
+      }
+
+      function applyProfile() {
+        const next = {};
+        for (const id of profileIds) next[id] = Number(document.getElementById('prof_' + id).value);
+        const statusEl = document.getElementById('profileStatus');
+        const bad = profileIds.some(id => !Number.isFinite(next[id])) ||
+          next.bedX < 100 || next.bedX > 1000 || next.bedY < 100 || next.bedY > 1000 ||
+          next.maxX <= next.minX + 2 || next.maxY <= next.minY + 2 || next.maxZ <= next.minZ + 0.2;
+        if (bad) {
+          if (statusEl) statusEl.textContent = 'Check the numbers: bed 100–1000 mm, and every max above its min.';
+          return;
+        }
+        PRINTER = next;
+        try { localStorage.setItem(PRINTER_KEY, JSON.stringify(PRINTER)); } catch (err) {}
+        applyPrinterGeometry();
+        stopPlayback();
+        state.playOffsetSec = 0;
+        compileTrackToGcode();
+        drawBedPreview(0);
+        if (statusEl) statusEl.textContent = `Box ${MIN_X}–${MAX_X} × ${MIN_Y}–${MAX_Y} × ${MIN_Z}–${MAX_Z} mm · legs ≤ ${LEG_MAX_XY_MM.toFixed(1)} mm XY / ${LEG_MAX_Z_MM.toFixed(2)} mm Z`;
+      }
+
+      document.getElementById('profileApplyBtn').addEventListener('click', applyProfile);
+      document.getElementById('profileResetBtn').addEventListener('click', () => {
+        PRINTER = { ...PRINTER_DEFAULTS };
+        try { localStorage.setItem(PRINTER_KEY, JSON.stringify(PRINTER)); } catch (err) {}
+        applyPrinterGeometry();
+        syncPrinterUI();
+        stopPlayback();
+        state.playOffsetSec = 0;
+        compileTrackToGcode();
+        drawBedPreview(0);
+        const statusEl = document.getElementById('profileStatus');
+        if (statusEl) statusEl.textContent = 'Back to the Snapmaker U1 defaults.';
+      });
+
+      syncPrinterUI();
+      renderAutoFit();
 
       // Preset Selection
       document.querySelectorAll('.preset-btn').forEach(btn => {
@@ -1899,8 +2771,13 @@
 
           if (ext === 'mid' || ext === 'midi') {
             state.customAudioCache = null;
-            events = parseMidiFile(buf);
+            const parsed = parseMidiFile(buf);
+            events = parsed.events;
+            state.customMidi = { title: cleanName, tracks: parsed.tracks, allEvents: parsed.events };
+            state.customMidiTrack = 'all';
           } else {
+            state.customMidi = null;
+            state.customMidiTrack = 'all';
             const res = await parseAudioFile(buf);
             events = res.events;
             bars = res.bars;
@@ -1935,20 +2812,25 @@
       });
 
       // Voice Mode Selector
+      function renderVoiceMode() {
+        document.querySelectorAll('.voice-mode-btn').forEach(b => {
+          const active = b.dataset.voicemode === state.voiceMode;
+          b.classList.toggle('bg-apple-card', active);
+          b.classList.toggle('dark:bg-darkapple-elevated', active);
+          b.classList.toggle('shadow-sm', active);
+          b.classList.toggle('font-semibold', active);
+          b.classList.toggle('text-apple-sub', !active);
+          b.classList.toggle('dark:text-darkapple-sub', !active);
+        });
+      }
+
       document.querySelectorAll('.voice-mode-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           state.voiceMode = btn.dataset.voicemode;
-          document.querySelectorAll('.voice-mode-btn').forEach(b => {
-            const active = b === btn;
-            b.classList.toggle('bg-apple-card', active);
-            b.classList.toggle('dark:bg-darkapple-elevated', active);
-            b.classList.toggle('shadow-sm', active);
-            b.classList.toggle('font-semibold', active);
-            b.classList.toggle('text-apple-sub', !active);
-            b.classList.toggle('dark:text-darkapple-sub', !active);
-          });
+          renderVoiceMode();
           stopPlayback();
           compileTrackToGcode();
+          saveSettings();
         });
       });
 
@@ -1959,17 +2841,20 @@
         document.getElementById('staccatoValue').textContent = `${state.staccatoMs} ms`;
         stopPlayback();
         compileTrackToGcode();
+        saveSettings();
       });
 
       // Acceleration & Octave Shift
       document.getElementById('accelSelect').addEventListener('change', e => {
         state.accel = Number(e.target.value);
         compileTrackToGcode();
+        saveSettings();
       });
       document.getElementById('octaveSelect').addEventListener('change', e => {
         state.octaveShift = Number(e.target.value);
         stopPlayback();
         compileTrackToGcode();
+        saveSettings();
       });
 
       // Dual-Handle Trim Timeline, Direct Waveform Bracket Dragging & Numerical Inputs
@@ -2058,9 +2943,22 @@
       });
 
       // 2D Preview Play/Stop & Timeline Scrubber
-      document.getElementById('previewBtn').addEventListener('click', () => {
+      function togglePlayback() {
         if (state.isPlaying) stopPlayback();
         else startPlayback();
+      }
+
+      document.getElementById('previewBtn').addEventListener('click', togglePlayback);
+
+      // Space toggles playback unless the user is typing in a field.
+      document.addEventListener('keydown', e => {
+        if (e.code !== 'Space' && e.key !== ' ') return;
+        if (e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;
+        const target = e.target;
+        if (target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' ||
+          target.tagName === 'SELECT' || target.isContentEditable)) return;
+        e.preventDefault();
+        togglePlayback();
       });
 
       document.getElementById('timelineScrubber').addEventListener('input', e => {
@@ -2068,6 +2966,7 @@
         const totalClip = Math.max(0.1, state.trimEnd - state.trimStart);
         state.playOffsetSec = (Number(e.target.value) / 1000) * totalClip;
         drawBedPreview(state.playOffsetSec);
+        drawNoteRoll(state.playOffsetSec);
       });
 
       // G-Code Output Tabs (Fluidd Console vs printer.cfg)
@@ -2089,10 +2988,119 @@
         tabMacroBtn.classList.toggle('font-semibold', !isConsole);
         tabMacroBtn.classList.toggle('text-apple-sub', isConsole);
         renderGcodeOutput();
+        saveSettings();
       }
 
       tabConsoleBtn.addEventListener('click', () => setOutputTab('console'));
       tabMacroBtn.addEventListener('click', () => setOutputTab('macro'));
+
+      // ---- Source-aware controls (imported G-code is played as written) ----------
+      function setBlockOff(id, off) {
+        const block = document.getElementById(id);
+        if (!block) return;
+        block.classList.toggle('is-off', off);
+        block.querySelectorAll('button, input, select').forEach(node => {
+          if ('disabled' in node) node.disabled = off;
+        });
+      }
+
+      const soundBlockIds = ['voiceModeBlock', 'staccatoBlock', 'accelBlock', 'octaveBlock', 'glideBlock', 'autoFitBlock', 'lowVolumeBlock'];
+      const resetSoundBtn = document.getElementById('resetSoundBtn');
+      const midiTrackRow = document.getElementById('midiTrackRow');
+      const midiTrackSelect = document.getElementById('midiTrackSelect');
+
+      function syncSoundUI() {
+        document.getElementById('staccatoRange').value = String(Math.max(0, STACCATO_STEPS.indexOf(state.staccatoMs)));
+        document.getElementById('staccatoValue').textContent = `${state.staccatoMs} ms`;
+        document.getElementById('accelSelect').value = String(state.accel);
+        document.getElementById('octaveSelect').value = state.octaveShift > 0 ? '+1' : String(state.octaveShift);
+        renderVoiceMode();
+        renderLowVolume();
+        renderGlide();
+        renderAutoFit();
+      }
+
+      function refreshMidiPicker() {
+        const tracks = state.customMidi ? state.customMidi.tracks : [];
+        const show = state.activeKey === 'custom' && tracks.length > 1;
+        midiTrackRow.style.display = show ? 'flex' : 'none';
+        midiTrackSelect.innerHTML = '';
+        if (!show) return;
+
+        const totalNotes = tracks.reduce((n, track) => n + track.noteCount, 0);
+        const all = document.createElement('option');
+        all.value = 'all';
+        all.textContent = `All instruments (${totalNotes} ${totalNotes === 1 ? 'note' : 'notes'})`;
+        midiTrackSelect.appendChild(all);
+        tracks.forEach(track => {
+          const opt = document.createElement('option');
+          opt.value = String(track.index);
+          opt.textContent = `Track ${track.index + 1} · ${track.noteCount} ${track.noteCount === 1 ? 'note' : 'notes'}`;
+          midiTrackSelect.appendChild(opt);
+        });
+        const valid = state.customMidiTrack === 'all' || tracks.some(track => String(track.index) === state.customMidiTrack);
+        state.customMidiTrack = valid ? state.customMidiTrack : 'all';
+        midiTrackSelect.value = state.customMidiTrack;
+      }
+
+      function refreshSourceControls() {
+        const isImport = state.activeKey === 'imported';
+        soundBlockIds.forEach(id => setBlockOff(id, isImport));
+        resetSoundBtn.disabled = isImport;
+        resetSoundBtn.classList.toggle('is-off', isImport);
+
+        const note = document.getElementById('soundImportNote');
+        note.style.display = isImport ? 'block' : 'none';
+
+        refreshMidiPicker();
+      }
+      refreshSourceUI = refreshSourceControls;
+
+      midiTrackSelect.addEventListener('change', () => {
+        const midi = state.customMidi;
+        if (!midi) return;
+        const value = midiTrackSelect.value;
+        const chosen = value === 'all'
+          ? { events: midi.allEvents }
+          : midi.tracks.find(track => String(track.index) === value);
+        if (!chosen) return;
+        state.customMidiTrack = value;
+        PRESET_SONGS.custom = { title: midi.title, events: chosen.events, bars: null };
+        loadSong('custom', chosen.events, null);
+      });
+
+      function resetSoundSettings() {
+        if (state.activeKey === 'imported') return;
+        const hadLowVolume = state.lowVolumeSensitivity;
+        const prevTrim = { start: state.trimStart, end: state.trimEnd };
+        state.voiceMode = '3track';
+        state.staccatoMs = 15;
+        state.accel = 15000;
+        state.octaveShift = 0;
+        state.autoFit = false;
+        state.autoShift = 0;
+        state.continuousGlide = false;
+        state.lowVolumeSensitivity = false;
+        state.playOffsetSec = 0;
+        stopPlayback();
+
+        if (state.activeKey === 'custom' && state.customAudioCache && hadLowVolume) {
+          const { monoData, sampleRate, bars, title } = state.customAudioCache;
+          const reExtracted = extractNotesFromStereoMix(monoData, sampleRate, false);
+          PRESET_SONGS.custom = { title, events: reExtracted, bars };
+          syncSoundUI();
+          loadSong('custom', reExtracted, bars);
+          updateTrim(prevTrim.start, Math.min(prevTrim.end, state.totalDuration));
+        } else {
+          syncSoundUI();
+          compileTrackToGcode();
+          renderAutoFit();
+          drawBedPreview(0);
+          drawNoteRoll(0);
+        }
+        saveSettings();
+      }
+      resetSoundBtn.addEventListener('click', resetSoundSettings);
 
       // Copy & Download G-Code
       document.getElementById('copyGcodeBtn').addEventListener('click', async () => {
@@ -2119,7 +3127,8 @@
         const blob = new Blob([text], { type: 'text/plain' });
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
-        const slug = (PRESET_SONGS[state.activeKey]?.title || 'chime').toLowerCase().replace(/[^a-z0-9]+/g, '_');
+        const sourceName = state.importName || PRESET_SONGS[state.activeKey]?.title || 'chime';
+        const slug = sourceName.toLowerCase().replace(/[^a-z0-9]+/g, '_');
         a.href = url;
         a.download = `orhan_prints_${slug}.gcode`;
         a.click();
@@ -2131,21 +3140,29 @@
         const ro = new ResizeObserver(() => {
           drawWaveform();
           drawBedPreview(state.playOffsetSec);
+          drawNoteRoll(state.playOffsetSec);
         });
         ro.observe(document.getElementById('waveformCanvas'));
         ro.observe(document.getElementById('bedCanvas'));
+        ro.observe(document.getElementById('noteRollCanvas'));
       } else {
         window.addEventListener('resize', () => {
           drawWaveform();
           drawBedPreview(state.playOffsetSec);
+          drawNoteRoll(state.playOffsetSec);
         });
       }
 
-      // Boot with default song ("Running Away Chime")
-      loadSong('runaway', PRESET_SONGS.runaway.events);
+      // Boot: restore the last sound.
+      syncSoundUI();
+      setOutputTab(state.outputTab);
+      refreshSourceControls();
+      const bootKey = BUILTIN_PRESET_KEYS.includes(SAVED_SETTINGS.activePreset) ? SAVED_SETTINGS.activePreset : 'runaway';
+      loadSong(bootKey, PRESET_SONGS[bootKey].events);
       requestAnimationFrame(() => {
         drawWaveform();
         drawBedPreview(0);
+        drawNoteRoll(0);
       });
     });
   </script>
