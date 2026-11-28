@@ -6,6 +6,14 @@ No installation, no server, and no command-line setup required.
 
 ---
 
+## Watch It in Action
+
+[![I Programmed My 3D Printer to Play RUSH E (No Speakers)](https://img.youtube.com/vi/7Ix7piGbFGY/hqdefault.jpg)](https://youtu.be/7Ix7piGbFGY)
+
+See the Snapmaker U1 play **RUSH E** with no speakers.
+
+---
+
 ## How to Use
 
 1. **Download the app:** Click **`index.html`** in the file list above, then click the **Download raw file** icon in the top-right corner.
