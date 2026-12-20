@@ -504,10 +504,12 @@
           <span class="font-mono text-[11px] text-apple-sub dark:text-darkapple-sub">bed &amp; safe box</span>
         </summary>
         <div class="px-5 sm:px-7 pb-6 space-y-4">
-          <p class="text-xs text-apple-sub dark:text-darkapple-sub leading-relaxed">Every song is compiled inside this box, and each leg is capped at half a box span — so a smaller box can only make the motion safer.</p>
+          <p class="text-xs text-apple-sub dark:text-darkapple-sub leading-relaxed">Every song stays inside this box. The default Z box is 10–50 mm, with Z15 as the start and return point and 10 mm clearance from the bed. This fits printers with less Z travel. Z motion is capped at 10 mm/s and planned for 200 mm/s²; firmware limits stay unchanged. Ping-Pong caps Z strokes at 0.75 mm; Continuous Glide can sweep the full 40 mm box.</p>
           <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
             <label class="block space-y-1.5"><span class="block font-mono text-[10px] uppercase tracking-wider text-apple-sub dark:text-darkapple-sub">Bed X (mm)</span><input id="prof_bedX" type="number" step="0.1" class="w-full rounded-lg bg-apple-elevated/70 dark:bg-darkapple-elevated border border-apple-border dark:border-darkapple-border px-2.5 py-1.5 font-mono text-xs tabular-nums focus:outline-none focus:ring-2 focus:ring-apple-blue" /></label>
             <label class="block space-y-1.5"><span class="block font-mono text-[10px] uppercase tracking-wider text-apple-sub dark:text-darkapple-sub">Bed Y (mm)</span><input id="prof_bedY" type="number" step="0.1" class="w-full rounded-lg bg-apple-elevated/70 dark:bg-darkapple-elevated border border-apple-border dark:border-darkapple-border px-2.5 py-1.5 font-mono text-xs tabular-nums focus:outline-none focus:ring-2 focus:ring-apple-blue" /></label>
+            <label class="block space-y-1.5"><span class="block font-mono text-[10px] uppercase tracking-wider text-apple-sub dark:text-darkapple-sub">Bed Z (mm)</span><input id="prof_bedZ" type="number" step="0.1" class="w-full rounded-lg bg-apple-elevated/70 dark:bg-darkapple-elevated border border-apple-border dark:border-darkapple-border px-2.5 py-1.5 font-mono text-xs tabular-nums focus:outline-none focus:ring-2 focus:ring-apple-blue" /></label>
+            <label class="block space-y-1.5"><span class="block font-mono text-[10px] uppercase tracking-wider text-apple-sub dark:text-darkapple-sub">Z start (mm)</span><input id="prof_startZ" type="number" step="0.01" class="w-full rounded-lg bg-apple-elevated/70 dark:bg-darkapple-elevated border border-apple-border dark:border-darkapple-border px-2.5 py-1.5 font-mono text-xs tabular-nums focus:outline-none focus:ring-2 focus:ring-apple-blue" /></label>
             <label class="block space-y-1.5"><span class="block font-mono text-[10px] uppercase tracking-wider text-apple-sub dark:text-darkapple-sub">X min</span><input id="prof_minX" type="number" step="0.1" class="w-full rounded-lg bg-apple-elevated/70 dark:bg-darkapple-elevated border border-apple-border dark:border-darkapple-border px-2.5 py-1.5 font-mono text-xs tabular-nums focus:outline-none focus:ring-2 focus:ring-apple-blue" /></label>
             <label class="block space-y-1.5"><span class="block font-mono text-[10px] uppercase tracking-wider text-apple-sub dark:text-darkapple-sub">X max</span><input id="prof_maxX" type="number" step="0.1" class="w-full rounded-lg bg-apple-elevated/70 dark:bg-darkapple-elevated border border-apple-border dark:border-darkapple-border px-2.5 py-1.5 font-mono text-xs tabular-nums focus:outline-none focus:ring-2 focus:ring-apple-blue" /></label>
             <label class="block space-y-1.5"><span class="block font-mono text-[10px] uppercase tracking-wider text-apple-sub dark:text-darkapple-sub">Y min</span><input id="prof_minY" type="number" step="0.1" class="w-full rounded-lg bg-apple-elevated/70 dark:bg-darkapple-elevated border border-apple-border dark:border-darkapple-border px-2.5 py-1.5 font-mono text-xs tabular-nums focus:outline-none focus:ring-2 focus:ring-apple-blue" /></label>
@@ -853,19 +855,54 @@
     // ----------------------------------------------------------------------------
     const STACCATO_STEPS = [0, 15, 30, 45, 60];
 
+    // Conservative standard Z values with headroom, so the G-code can run on
+    // more printers. For reference, Snapmaker U1 stock firmware (v2.2.0) allows
+    // max_z_velocity: 30 and max_z_accel: 500; its SHAKE_Z macro briefly uses
+    // 50 mm/s and 780 mm/s². The app does not use those maximums and does not
+    // send printer-specific limit commands. It caps generated Z motion to the
+    // standard 10 mm/s, 200 mm/s² envelope and leaves firmware limits unchanged.
+    const Z_SAFE_LIMITS = {
+      velocity: 10,
+      accel: 200,
+      maxStrokeMm: 0.75
+    };
+    const U1_BUILD_HEIGHT = 270;
+    const MIN_BED_Z = 50;
+
+    function isValidBedZ(value) {
+      return Number.isFinite(value) && value >= MIN_BED_Z && value <= U1_BUILD_HEIGHT;
+    }
+    function isValidZRange(p) {
+      return Number.isFinite(p.minZ) && p.minZ >= 0 &&
+        Number.isFinite(p.maxZ) && p.maxZ <= p.bedZ && p.maxZ > p.minZ + 0.2;
+    }
+    function isValidStartZ(p) {
+      return Number.isFinite(p.startZ) && p.startZ >= p.minZ && p.startZ <= p.maxZ;
+    }
+
+    // Highest Z speed that still fits the 10 mm/s, 200 mm/s² envelope for a
+    // move of this Z distance. Same rule for song strokes and return moves.
+    function zSafeSpeedForDistance(distance) {
+      const d = Math.abs(distance);
+      if (!(d > 0)) return Z_SAFE_LIMITS.velocity;
+      return Math.min(Z_SAFE_LIMITS.velocity, Math.sqrt(Z_SAFE_LIMITS.accel * d));
+    }
+
     // Geometry is a profile, not a hardcoded machine. The defaults are the U1's
-    // 270 mm bed and the box every song is compiled into; the leg caps are derived
-    // from the box, so a smaller profile can only make the motion safer.
+    // 270 mm bed. Z uses a compact 10-50 mm box starting at Z15 so printers with
+    // much less Z travel can run the same G-code. The leg caps are derived from
+    // the box, so a smaller profile is always safer.
     const PRINTER_KEY = 'orhan_prints_printer_v1';
     const PRINTER_DEFAULTS = {
-      bedX: 270, bedY: 270,
-      minX: 102, maxX: 168, minY: 98, maxY: 172, minZ: 12.8, maxZ: 17.2
+      bedX: 270, bedY: 270, bedZ: 270,
+      minX: 102, maxX: 168, minY: 98, maxY: 172,
+      minZ: 10, maxZ: 50, startZ: 15
     };
     let PRINTER = { ...PRINTER_DEFAULTS };
-    let CENTER_X = 135, CENTER_Y = 135, CENTER_Z = 15;
-    let MIN_X = 102, MAX_X = 168, MIN_Y = 98, MAX_Y = 172, MIN_Z = 12.8, MAX_Z = 17.2;
+    let CENTER_X = 135, CENTER_Y = 135, START_Z = 15;
+    let MIN_X = 102, MAX_X = 168, MIN_Y = 98, MAX_Y = 172, MIN_Z = 10, MAX_Z = 50;
     let LEG_MAX_XY_MM = 16;
-    let LEG_MAX_Z_MM = 1.2;
+    let LEG_MAX_Z_MM = Z_SAFE_LIMITS.maxStrokeMm;
 
     function applyPrinterGeometry() {
       MIN_X = PRINTER.minX; MAX_X = PRINTER.maxX;
@@ -873,21 +910,52 @@
       MIN_Z = PRINTER.minZ; MAX_Z = PRINTER.maxZ;
       CENTER_X = Number(((MIN_X + MAX_X) / 2).toFixed(1));
       CENTER_Y = Number(((MIN_Y + MAX_Y) / 2).toFixed(1));
-      CENTER_Z = Number(((MIN_Z + MAX_Z) / 2).toFixed(1));
+      PRINTER.startZ = Number(Math.min(MAX_Z, Math.max(MIN_Z, PRINTER.startZ)).toFixed(2));
+      START_Z = PRINTER.startZ;
       // Half a box span is the geometric limit for one leg; beyond it a reversal
-      // can land outside. The caps never exceed the old fixed 16 mm / 1.2 mm.
+      // can land outside. Z is also capped at the SHAKE_Z stroke of 0.75 mm.
       LEG_MAX_XY_MM = Math.min(16, (MAX_X - MIN_X) / 2, (MAX_Y - MIN_Y) / 2);
-      LEG_MAX_Z_MM = Math.min(1.2, (MAX_Z - MIN_Z) / 2);
+      LEG_MAX_Z_MM = Math.min(Z_SAFE_LIMITS.maxStrokeMm, (MAX_Z - MIN_Z) / 2);
     }
 
     function readPrinterProfile() {
+      let normalized = false;
       try {
         const saved = JSON.parse(localStorage.getItem(PRINTER_KEY) || 'null');
         if (saved && Number.isFinite(saved.bedX) && Number.isFinite(saved.maxX)) {
+          // Read old default Z boxes (12.8-17.2, 10-20 or 10-260) as the
+          // 10-50 mm box. Custom profiles keep their own values.
+          const oldDefaultBox = (saved.startZ === undefined && saved.minZ === 12.8 && saved.maxZ === 17.2) ||
+            (saved.minZ === 10 && (saved.maxZ === 20 || saved.maxZ === 260) && saved.startZ === 15);
+          if (oldDefaultBox) {
+            saved.minZ = PRINTER_DEFAULTS.minZ;
+            saved.maxZ = PRINTER_DEFAULTS.maxZ;
+            saved.startZ = PRINTER_DEFAULTS.startZ;
+            normalized = true;
+          }
           PRINTER = { ...PRINTER_DEFAULTS, ...saved };
         }
       } catch (err) {}
+      if (!isValidBedZ(PRINTER.bedZ)) {
+        PRINTER.bedZ = PRINTER_DEFAULTS.bedZ;
+        normalized = true;
+      }
+      let zReset = false;
+      if (!isValidZRange(PRINTER)) {
+        PRINTER.minZ = PRINTER_DEFAULTS.minZ;
+        PRINTER.maxZ = Math.min(PRINTER_DEFAULTS.maxZ, PRINTER.bedZ);
+        zReset = true;
+        normalized = true;
+      }
+      if (!isValidStartZ(PRINTER) || zReset) {
+        PRINTER.startZ = PRINTER_DEFAULTS.startZ;
+        normalized = true;
+      }
+      PRINTER.startZ = Math.min(PRINTER.maxZ, Math.max(PRINTER.minZ, PRINTER.startZ));
       applyPrinterGeometry();
+      if (normalized) {
+        try { localStorage.setItem(PRINTER_KEY, JSON.stringify(PRINTER)); } catch (err) {}
+      }
     }
     readPrinterProfile();
 
@@ -1319,7 +1387,7 @@
 
     function parseGcodeMoves(text) {
       const moves = [];
-      let rel = false, x = CENTER_X, y = CENTER_Y, z = CENTER_Z, feed = 0, t = 0, truncated = false;
+      let rel = false, x = CENTER_X, y = CENTER_Y, z = START_Z, feed = 0, t = 0, truncated = false;
       for (const raw of String(text || '').split(/\r?\n/)) {
         const line = raw.replace(/;.*$/, '').trim();
         if (!line) continue;
@@ -1479,10 +1547,12 @@
       const moves = [];
       let curX = CENTER_X;
       let curY = CENTER_Y;
-      let curZ = CENTER_Z;
+      let curZ = START_Z;
       let dirA = 1;
       let dirB = 1;
       let dirZ = 1;
+      let zRun = 0;
+      const zStrokeCap = state.continuousGlide ? Infinity : LEG_MAX_Z_MM;
       let timelineCursor = 0;
 
       for (const ev of clipped) {
@@ -1556,7 +1626,7 @@
           const totalDB = vB * playDur;
           const totalDZ = vZ * playDur;
           const maxSpanXY = (totalDA + totalDB) / 2;
-          numLegs = Math.max(1, Math.ceil(Math.max(maxSpanXY / 24.0, totalDZ / 1.5)));
+          numLegs = Math.max(1, Math.ceil(Math.max(maxSpanXY / 24.0, totalDZ / (2 * LEG_MAX_Z_MM))));
         } else {
           numLegs = Math.max(1, Math.round(playDur / MIN_PINGPONG_LEG_SEC));
         }
@@ -1625,21 +1695,45 @@
             }
           }
 
-          if (curZ + dz > MAX_Z || curZ + dz < MIN_Z) {
-            dirZ = -dirZ;
-            dz = dirZ * dZ;
+          // Keep Z moving in the same direction until it reaches the SHAKE_Z
+          // stroke (ping-pong) or the profile wall (continuous glide). This makes
+          // larger, safer strokes than reversing the heavy bed on every 80 ms leg.
+          if (dZ > 0) {
+            const outside = curZ + dz > MAX_Z + 1e-9 || curZ + dz < MIN_Z - 1e-9;
+            const tooLong = zRun + dZ > zStrokeCap + 1e-9;
+            if (outside || tooLong) {
+              const flippedDz = -dirZ * dZ;
+              const flippedInside = curZ + flippedDz >= MIN_Z - 1e-9 && curZ + flippedDz <= MAX_Z + 1e-9;
+              if (flippedInside) {
+                dirZ = -dirZ;
+                dz = flippedDz;
+              } else if (outside) {
+                dz = Math.max(MIN_Z - curZ, Math.min(MAX_Z - curZ, dz));
+              }
+              zRun = 0;
+            }
+            dz = Math.max(MIN_Z - curZ, Math.min(MAX_Z - curZ, dz));
+            zRun += Math.abs(Number(dz.toFixed(3)));
+          } else {
+            dz = 0;
           }
 
           const qdx = Number(dx.toFixed(3));
           const qdy = Number(dy.toFixed(3));
-          const qdz = Number(dz.toFixed(3));
+          const qdz = Number(Math.max(MIN_Z - curZ, Math.min(MAX_Z - curZ, dz)).toFixed(3));
 
           const dist3D = Math.sqrt(qdx * qdx + qdy * qdy + qdz * qdz);
-          const feedrate = dist3D > 0 ? Math.min(24000, Math.max(60, (dist3D / legDur) * 60)) : 3000;
+          let feedrate = dist3D > 0 ? (dist3D / legDur) * 60 : 3000;
+          if (dist3D > 0 && Math.abs(qdz) > 1e-9) {
+            // Keep the requested Z move inside the 10 mm/s and 200 mm/s² envelope.
+            const zPlayMax = zSafeSpeedForDistance(qdz);
+            feedrate = Math.min(feedrate, (dist3D / Math.abs(qdz)) * zPlayMax * 60);
+          }
+          const moveFeed = dist3D > 0 ? Math.min(24000, Math.max(1, Math.floor(feedrate))) : 3000;
 
           curX = Number((curX + qdx).toFixed(3));
           curY = Number((curY + qdy).toFixed(3));
-          curZ = Number((curZ + qdz).toFixed(3));
+          curZ = Math.min(MAX_Z, Math.max(MIN_Z, Number((curZ + qdz).toFixed(3))));
 
           moves.push({
             type: 'move',
@@ -1647,7 +1741,7 @@
             dur: legDur,
             dx: qdx, dy: qdy, dz: qdz,
             x: curX, y: curY, z: curZ,
-            f: Math.round(feedrate),
+            f: moveFeed,
             fA, fB, fZ
           });
 
@@ -1656,7 +1750,6 @@
           if (!state.continuousGlide) {
             dirA = -dirA;
             dirB = -dirB;
-            dirZ = -dirZ;
           }
         }
 
@@ -1676,11 +1769,19 @@
 
       const songTitle = PRESET_SONGS[state.activeKey]?.title || 'Custom Track';
       const motionLabel = state.continuousGlide ? 'Continuous Glide' : 'Ping-Pong';
+      const zStrokeLabel = state.continuousGlide
+        ? 'Z sweeps inside the safe box'
+        : `Z stroke <= ${LEG_MAX_Z_MM.toFixed(2)} mm`;
+      const zRapidFeed = Math.max(1, Math.round(Z_SAFE_LIMITS.velocity * 60));
       const bodyLines = [
         `; orhan.prints — Snapmaker U1 Stepper Synth`,
         `; Track: ${songTitle} | Mode: ${state.voiceMode} | Motion: ${motionLabel} | M204 S${state.accel}`,
+        `; Z: ${MIN_Z}-${MAX_Z} mm box, start ${START_Z} mm, ${zStrokeLabel}, safe ${Z_SAFE_LIMITS.velocity} mm/s and ${Z_SAFE_LIMITS.accel} mm/s² plan (firmware limits unchanged)`,
+        `; To enforce the same Z limits in U1 firmware: max_z_velocity: ${Z_SAFE_LIMITS.velocity}, max_z_accel: ${Z_SAFE_LIMITS.accel}`,
+        `; Home all axes (G28) first. The first Z move assumes a homed position away from Z${START_Z}.`,
         `G90`,
-        `G1 X${CENTER_X.toFixed(1)} Y${CENTER_Y.toFixed(1)} Z${CENTER_Z.toFixed(1)} F6000`,
+        `G1 Z${START_Z} F${zRapidFeed}`,
+        `G1 X${CENTER_X.toFixed(1)} Y${CENTER_Y.toFixed(1)} F6000`,
         `M400`,
         `M204 S${state.accel}`,
         `G91`
@@ -1703,7 +1804,12 @@
       bodyLines.push(`M400`);
       bodyLines.push(`M204 S6000`);
       bodyLines.push(`G90`);
-      bodyLines.push(`G1 X${CENTER_X.toFixed(1)} Y${CENTER_Y.toFixed(1)} Z${CENTER_Z.toFixed(1)} F6000`);
+      const zReturnDist = Math.abs(curZ - START_Z);
+      if (zReturnDist > 1e-6) {
+        const zReturnFeed = Math.max(1, Math.floor(zSafeSpeedForDistance(zReturnDist) * 60));
+        bodyLines.push(`G1 Z${START_Z} F${zReturnFeed}`);
+      }
+      bodyLines.push(`G1 X${CENTER_X.toFixed(1)} Y${CENTER_Y.toFixed(1)} F6000`);
 
       state.consoleGcode = bodyLines.join('\n');
 
@@ -2182,7 +2288,7 @@
       ctx.strokeRect(safeX, safeY, safeW, safeH);
       ctx.setLineDash([]);
 
-      let curX = CENTER_X, curY = CENTER_Y, curZ = CENTER_Z;
+      let curX = CENTER_X, curY = CENTER_Y, curZ = START_Z;
       let fA = 0, fB = 0, fZ = 0;
       let activeIdx = -1;
 
@@ -2696,7 +2802,7 @@
       });
 
       // Printer profile (collapsed at the bottom of the page)
-      const profileIds = ['bedX', 'bedY', 'minX', 'maxX', 'minY', 'maxY', 'minZ', 'maxZ'];
+      const profileIds = ['bedX', 'bedY', 'bedZ', 'startZ', 'minX', 'maxX', 'minY', 'maxY', 'minZ', 'maxZ'];
 
       function syncPrinterUI() {
         for (const id of profileIds) {
@@ -2711,19 +2817,22 @@
         const statusEl = document.getElementById('profileStatus');
         const bad = profileIds.some(id => !Number.isFinite(next[id])) ||
           next.bedX < 100 || next.bedX > 1000 || next.bedY < 100 || next.bedY > 1000 ||
-          next.maxX <= next.minX + 2 || next.maxY <= next.minY + 2 || next.maxZ <= next.minZ + 0.2;
+          !isValidBedZ(next.bedZ) ||
+          next.maxX <= next.minX + 2 || next.maxY <= next.minY + 2 ||
+          !isValidZRange(next) || !isValidStartZ(next);
         if (bad) {
-          if (statusEl) statusEl.textContent = 'Check the numbers: bed 100–1000 mm, and every max above its min.';
+          if (statusEl) statusEl.textContent = `Check the numbers: X/Y beds 100–1000 mm, U1 bed Z ${MIN_BED_Z}–${U1_BUILD_HEIGHT} mm, 0 ≤ Z min < Z max ≤ bed Z, and Z start inside the Z box.`;
           return;
         }
         PRINTER = next;
-        try { localStorage.setItem(PRINTER_KEY, JSON.stringify(PRINTER)); } catch (err) {}
         applyPrinterGeometry();
+        syncPrinterUI();
+        try { localStorage.setItem(PRINTER_KEY, JSON.stringify(PRINTER)); } catch (err) {}
         stopPlayback();
         state.playOffsetSec = 0;
         compileTrackToGcode();
         drawBedPreview(0);
-        if (statusEl) statusEl.textContent = `Box ${MIN_X}–${MAX_X} × ${MIN_Y}–${MAX_Y} × ${MIN_Z}–${MAX_Z} mm · legs ≤ ${LEG_MAX_XY_MM.toFixed(1)} mm XY / ${LEG_MAX_Z_MM.toFixed(2)} mm Z`;
+        if (statusEl) statusEl.textContent = `Box ${MIN_X}–${MAX_X} × ${MIN_Y}–${MAX_Y} × ${MIN_Z}–${MAX_Z} mm · Z start ${START_Z} mm · Ping-Pong legs ≤ ${LEG_MAX_XY_MM.toFixed(1)} mm XY / ${LEG_MAX_Z_MM.toFixed(2)} mm Z · Z plan ${Z_SAFE_LIMITS.velocity} mm/s, ${Z_SAFE_LIMITS.accel} mm/s² (firmware unchanged)`;
       }
 
       document.getElementById('profileApplyBtn').addEventListener('click', applyProfile);
@@ -2737,7 +2846,7 @@
         compileTrackToGcode();
         drawBedPreview(0);
         const statusEl = document.getElementById('profileStatus');
-        if (statusEl) statusEl.textContent = 'Back to the Snapmaker U1 defaults.';
+        if (statusEl) statusEl.textContent = 'Back to the Snapmaker U1 defaults: Z 10–50 mm, start 15 mm.';
       });
 
       syncPrinterUI();
