@@ -158,12 +158,6 @@ Every song is checked against this box before export. If a move would leave it, 
 
 Everything runs in your browser from the one `index.html` file. The page blocks its own network access, so your songs never leave your computer.
 
-To run the offline tests (needs [Node.js](https://nodejs.org), no packages):
-
-```bash
-node tests/run.js
-```
-
 ---
 
 ## License
